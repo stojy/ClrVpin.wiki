@@ -1,2 +1,2 @@
-## Algorithm
+### Algorithm
 1. 
