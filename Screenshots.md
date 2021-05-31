@@ -1,15 +1,15 @@
 ### Home
-![image](https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/home.png)
+<img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/home.png width=400/>
 
 ### Settings
-![image](https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/settings.png)
+<img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/settings.png width=600/>
 
 ### Scanner
-![image](https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/scanner-settings.png)
-![image](https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/scanner-results.png)
-![image](https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/scanner-explorer.png)
-![image](https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/scanner-statistics.png)
-![image](https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/scanner-logs.png)
+<div><img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/scanner-settings.png width=400/></div>
+<div><img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/scanner-results.png width=500/></div>
+<div><img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/scanner-statistics.png width=400/></div>
+<div><img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/scanner-explorer.png width=1920/></div>
+<div><img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/scanner-logs.png width=1920/></div>
 
 ### About
-![image](https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/about.png)
+<img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/about.png width=400/>
