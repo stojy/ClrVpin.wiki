@@ -1,4 +1,4 @@
-### Past, Present and Future
+### Major Milestones
 - [x] Scanner: Frontend media; table video, backglass video, table audio, launch audio, and wheels
 - [x] Installer: msi double click installer
 - [ ] Scanner: VP Content; tables and backglass
