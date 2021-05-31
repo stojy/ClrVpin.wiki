@@ -1,4 +1,4 @@
-## Various random screenshots
+## Screenshots
 ![image](https://user-images.githubusercontent.com/11408611/119373295-d5c8ae00-bcea-11eb-9d1b-7cc5c0be357e.png)
 ![image](https://user-images.githubusercontent.com/11408611/119373480-09a3d380-bceb-11eb-8002-7b3645c98ee2.png)
 ![image](https://user-images.githubusercontent.com/11408611/119373518-145e6880-bceb-11eb-9783-3b74e66750ea.png)
