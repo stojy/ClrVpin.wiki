@@ -1,3 +1,5 @@
+A picture is worth thousand words.
+
 ### Home
 <img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/home.png width=400/>
 
