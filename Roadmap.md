@@ -1,7 +1,8 @@
-### Major Milestones
+### Milestones
 - [x] Scanner: Frontend media; table video, backglass video, table audio, launch audio, and wheels
 - [x] Installer: msi double click installer
 - [x] Wiki: provide some useful info
+- [ ] Events: CI build.. and some more unit test.
 - [ ] Scanner: VP Content; tables and backglass
 - [ ] Rebuilder: import new files from another folder
 - [ ] Scanner: check for missing tables (via internet)
