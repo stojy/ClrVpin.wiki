@@ -7,5 +7,7 @@ Which gave rise to.. [ClrVpin](https://github.com/stojy/ClrVpin).
 
 ### How?
 - A fast lightweight application written in WPF via c# targetting .net core (v5).
-- Tested against Win10.  In theory though it will work against other flavours of Windows and even Linux if that's your thing.
+- Tested against..
+  - Win10.  In theory though it will work against other flavours of Windows and even Linux if that's your thing.
+  - [PinballY](https://github.com/mjrgh/PinballY) using the [PinballX](https://forums.gameex.com/forums/files/file/527-pinballx/) database file(s).  In theory, will work against PinballY's native database file(s) too.
 - Effectively mapped out the manual workflows involved in maintaining the VP collectiona and then automating them.
