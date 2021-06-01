@@ -11,11 +11,10 @@
    1. 'Trainer Wheels' is on by default, this ensures no files will be modified on your system.  Be sure to turn off this feature when you're ready to take the plunge.
    <img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/settings-highlighted.png width=500/>
 1. Back to the home page (the settings are saved automatically).
-1. Start the Scanner
-1. Configure the scanner as required.  It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help.
+1. Select Scanner (big green button) and configure the scanner as required.  It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help.
 1. Select 'Start' and cross your fingers (only kidding).
-1. Review the various output..
-   1. Results window - shows tables which have been flagged as bad
+1. Review the output windows..
+   1. Results - shows tables which have been flagged as bad
       1. Use the filter options (text search, content, and criteria) to find any specific table content you wna to review.
       1. Expand the table to inspect any issues.
       1. Right click the issues to get some nifty context features.. open file, show in explorer, copy path, etc.
@@ -30,14 +29,17 @@
          2. ❗ = table needs some TLC (aka fixing).
       1. Open media files (uses your default applicaiton)
       <img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/scanner-explorer.png width=500/>
-   1. Results window
-      1. Use the filter options (text search, content, and criteria) to find any specific table content you wna to review.
-      1. Expand the table to inspect any issues.
-      1. Right click the issues to get some nifty context features.. open file, show in explorer, copy path, etc.
-      <img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/scanner-explorer.png width=500/>
-   1. Results window
-      1. Use the filter options (text search, content, and criteria) to find any specific table content you wna to review.
-      1. Expand the table to inspect any issues.
-      1. Right click the issues to get some nifty context features.. open file, show in explorer, copy path, etc.
-      <img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/scanner-results.png width=500/>
+   1. Statistics
+      1. If you're super keen.. review the breakdown of each criteria checked cross referenced by each content type.
+      1. If not.. jump to the bottom and look at the totals..
+         1. Totals - self explanatory (I hope)
+         1. Valid Files..
+            1. "<number of files> (<size of files>)".
+            1. Collection: you'll want to get this number up to 100%.  Good luck!!
+         1. Fixed and Fixable Files - a quick summary of what's been fixed (or would of been fixed if 'Trainer Wheels' was enabled)
+         1. Time taken - nope, it's not broken.. it really was that quick!!
+      <img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/scanner-statistics.png width=300/>
+   1. Logs
+      1. Mostly for debugging, but for the super keen.. you can inspect exactly what happened.
+      <img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/scanner-logs.png width=1500/>
 
