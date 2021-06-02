@@ -3,7 +3,7 @@
 - Hover over the controls to get some nifty help.
 - Leave 'Trainer Wheels' on (in settings screen) to ensure no files are changed.
 
-### Instructions - Step-By-Step
+### Step-By-Step
 1. Install the latest version from the [releases](https://github.com/stojy/ClrVpin/releases) page.
 1. Run the application via the Start Menu short cut.<br/>
    <img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/home.png width=300/>
