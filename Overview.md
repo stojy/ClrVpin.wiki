@@ -6,7 +6,7 @@ What I really wanted was a [ClrMamePro](https://mamedev.emulab.it/clrmamepro/) e
 Which gave rise to.. [ClrVpin](https://github.com/stojy/ClrVpin).
 
 ### How?
-- A fast lightweight application written in WPF via c# targetting .net core (v5).
+- A fast lightweight desktop application using WPF, written in c# targetting the latest .net framework (v5).
 - Tested against..
   - Win10.  In theory though it will work against other flavours of Windows and even Linux if that's your thing.
   - [PinballY](https://github.com/mjrgh/PinballY) using the [PinballX](https://forums.gameex.com/forums/files/file/527-pinballx/) database file(s).  In theory, will work against PinballY's native database file(s) too.
