@@ -19,7 +19,7 @@
       1. Use the filter options (text search, content, and criteria) to find any specific table content you wna to review.
       1. Expand the table to inspect any issues.
       1. Right click the issues to get some nifty context features.. open file, show in explorer, copy path, etc.
-      <img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/scanner-results.png width=500/>
+      <img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/scanner-results.png width=700/>
    1. Explorer - all tables.
       1. Lists ALL of the tables referenced in your front end database.
       2. Links to the IPDB entry if either entries exist in the DB..
