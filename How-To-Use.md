@@ -10,7 +10,7 @@
 1. Update your settings..
    1. Specify the required folders.  Note, the 'Auto Assign' button will update the front end media folders to the default locations.
    1. 'Trainer Wheels' is on by default, this ensures no files will be modified on your system.  Be sure to turn off this feature when you're ready to take the plunge.
-   <img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/settings-highlighted.png width=700/>
+   <img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/settings-highlighted.png width=800/>
 1. Back to the home page (the settings are saved automatically).
 1. Select Scanner (big green button) and configure the scanner as required.  It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help.
 1. Select 'Start' and cross your fingers (just kidding).
