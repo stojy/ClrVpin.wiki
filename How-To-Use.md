@@ -6,7 +6,7 @@
 ### Step-By-Step
 1. Install the latest version from the [releases](https://github.com/stojy/ClrVpin/releases) page.
 1. Run the application via the Start Menu short cut.<br/>
-   <img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/home.png width=300/>
+   <img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/home.png width=350/>
 1. Update your settings..
    1. Specify the required folders.  Note, the 'Auto Assign' button will update the front end media folders to the default locations.
    1. 'Trainer Wheels' is on by default, this ensures no files will be modified on your system.  Be sure to turn off this feature when you're ready to take the plunge.
@@ -30,7 +30,7 @@
          2. ❗ = table needs some TLC (aka fixing).
       1. Open media files (uses your default applicaiton)
       1. Sort and re-order table columns
-      <img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/scanner-explorer.png width=1200/>
+      <img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/scanner-explorer.png width=1500/>
 
    1. Statistics
       1. Top section - if you're super keen, review the breakdown of each checked criteria against every checked content type
