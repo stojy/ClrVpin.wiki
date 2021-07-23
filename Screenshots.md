@@ -1,9 +1,11 @@
 <!-- need to embed images using html instead of markdown because github's MD doesn't support resizing -->
+<head>
 <style>
 <!-- open images in new window --<
 a {
 target: "_blank";
 }
+</head>
 
 <!-- proportionally scale images --<
 img {
