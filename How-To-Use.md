@@ -49,8 +49,7 @@
       <img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/explorer.png width=1500/>
 
 #### Statistics Window
-1. Top section - if you're super keen, you can review the breakdown of each checked criteria against every checked content type
-     <img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/statistics.png width=450/>
+1. Top section - if you're super keen, you can review the breakdown of each checked criteria against every checked content type <div><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/statistics.png width=450/></div>
     1. Format: xxx/yyy [(<size>)]: <action> www (<size>), <action> zzz (<size>)
        - xxx = tables that have matching content type for the specific criteria
        - yyy = all possible tables defined in your PinballX database file.  n/a for unknown and unsupported, i.e. since there was no corresponding database table entry.
