@@ -1,6 +1,8 @@
 A picture is worth thousand words.
 
 ### Home
+![ClrVpin - 1280x640](https://user-images.githubusercontent.com/11408611/117466530-654d2d80-af85-11eb-8493-c49034aa9315.png)
+![ClrVpin - 1280x640](https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/home.png)
 <img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/home.png width=400/>
 
 ### Settings
