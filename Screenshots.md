@@ -5,6 +5,7 @@ A picture is worth thousand words.
 ![ClrVpin - 200x100](https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/home.png)
 ![Image](https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/home.png)
 ![blah](https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/home.png)
+<a href="url"><img src="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/home.png" align="left" height="48" width="48" ></a>
 
 ### Settings
 <img src=https://github.com/stojy/ClrVpin/blob/master/docs/screenshots/settings.png width=600/>
