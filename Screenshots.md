@@ -5,19 +5,19 @@
 a {
 target: "_blank";
 }
-</head>
 
-<!-- proportionally scale images --<
+<!-- proportionally scale images -->
 img {
 width: auto;
 height: auto;
 }
 </style>
+</head>
 
 A picture is worth thousand words.
 
 ### Home
-<a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/home.png"><img src="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/home.png" height=400></a>
+<a target="_blank" href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/home.png"><img src="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/home.png" height=400></a>
 
 ### Settings
 <a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/settings.png height=600/></a>
