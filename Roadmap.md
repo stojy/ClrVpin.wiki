@@ -2,8 +2,8 @@
 - [x] Scanner: Frontend media; table video, backglass video, table audio, launch audio, and wheels
 - [x] Installer: msi double click installer
 - [x] Wiki: provide some useful info
-- [ ] Rebuilder: import new files from another folder  ⭐in progress⭐ 
-- [ ] Scanner: VP Content; tables and backglass
+- [x] Rebuilder: import new files from another folder
+- [ ] Scanner: VP Content; tables and backglass ⭐in progress⭐
 - [ ] Scanner: check for missing tables (via internet)
 - [ ] Scanner: check for outdated tables (via internet)
 - [ ] Scanner explorer: link to 3rd party websites for missing content
