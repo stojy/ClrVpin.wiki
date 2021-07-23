@@ -13,7 +13,7 @@ A picture is worth thousand words.
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner-results.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner-results.png height=400/></div></a>
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner-statistics.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner-statistics.png height=800/></div></a>
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner-explorer.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner-explorer.png width=500/></div></a>
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner-logs.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner-logs.png height=800/></div></a>
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner-logs.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner-logs.png width="auto" height=600/></div></a>
 
 ### About
 <a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about.png height=400/></a>
