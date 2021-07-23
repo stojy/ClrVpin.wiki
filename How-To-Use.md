@@ -1,7 +1,7 @@
 ### TL&DR
 - Workflow is essentially the same as [ClrMamePro](https://mamedev.emulab.it/clrmamepro/), albiet it hopefully a little easier to use.
 - Hover over the controls to get some nifty help.
-- Leave 'Trainer Wheels' on (in settings screen) to ensure no files are changed.
+- Leave 'Trainer Wheels' on to ensure no files are changed.. useful whilst you're working out how everything hangs together.
 
 ### Step-By-Step
 1. Install the latest version from the [releases](https://github.com/stojy/ClrVpin/releases) page.
