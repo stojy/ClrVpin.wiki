@@ -1,18 +1,4 @@
 <!-- need to embed images using html instead of markdown because github's MD doesn't support resizing -->
-<head>
-<style>
-<!-- open images in new window --<
-a {
-target: "_blank";
-}
-
-<!-- proportionally scale images -->
-img {
-width: auto;
-height: auto;
-}
-</style>
-</head>
 
 A picture is worth thousand words.
 
