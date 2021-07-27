@@ -3,7 +3,7 @@
 - [x] Installer: msi double click installer
 - [x] Wiki: provide some useful info
 - [x] Rebuilder: import new files from another folder
-- [x] Scanner: VP Content; tables and backglass
+- [x] Scanner: VP Content; table, backglass, POV, VBS, etc.
 - [ ] Scanner: check for missing tables (via internet)  ⭐considering!!⭐
 - [ ] Scanner: check for outdated tables (via internet)
 - [ ] Scanner explorer: link to 3rd party websites for missing content
