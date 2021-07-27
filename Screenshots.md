@@ -25,3 +25,6 @@ A picture is worth thousand words.
 
 ### About
 <a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about.png height=400/></a>
+
+### Donate
+<a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/donate.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/donate.png height=400/></a>
