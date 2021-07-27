@@ -3,8 +3,8 @@
 - [x] Installer: msi double click installer
 - [x] Wiki: provide some useful info
 - [x] Rebuilder: import new files from another folder
-- [ ] Scanner: VP Content; tables and backglass ⭐in progress⭐
-- [ ] Scanner: check for missing tables (via internet)
+- [x] Scanner: VP Content; tables and backglass
+- [ ] Scanner: check for missing tables (via internet)  ⭐thinking!⭐
 - [ ] Scanner: check for outdated tables (via internet)
 - [ ] Scanner explorer: link to 3rd party websites for missing content
 - [ ] Scanner/Rebuilder: improve fuzzy matching features; percentage match, alterative algorithms, etc.
