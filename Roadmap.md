@@ -4,7 +4,9 @@
 - [x] Wiki: provide some useful info
 - [x] Rebuilder: import new files from another folder
 - [x] Scanner: VP Content; table, backglass, POV, VBS, etc.
-- [ ] Scanner: check for missing tables (via internet)  ⭐considering!!⭐
+- [x] Scanner: additional content types; flyers, instruction cards, etc
+- [x] Scanner: multiple file match options; name (existing), most recent, and largest size
+- [ ] Scanner: check for missing tables (via internet)  ⭐considering⭐
 - [ ] Scanner: check for outdated tables (via internet)
 - [ ] Scanner explorer: link to 3rd party websites for missing content
 - [ ] Scanner/Rebuilder: improve fuzzy matching features; percentage match, alterative algorithms, etc.
