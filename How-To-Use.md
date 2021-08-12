@@ -12,7 +12,7 @@
 1. Update your settings..
    1. Specify the required folders.  Note, the 'Auto Assign' button will update the front end media folders to the default locations.
    1. 'Trainer Wheels' is on by default, this ensures no files will be modified on your system.  Be sure to turn off this feature when you're ready to take the plunge.
-   <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/settings.png height=400/></div></a>
+   <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/settings.png height=400/></div></a>
 1. Back to the home page (the settings are saved automatically).
 
 #### Scanner
