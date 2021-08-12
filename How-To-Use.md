@@ -33,7 +33,7 @@
    1. Use the filter options (text search, content, and criteria) to find any specific table content you wna to review.
    1. Expand the table to inspect any issues.
    1. Right click the issues to get some nifty context features.. open file, show in explorer, copy path, etc.
-      <img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/results.png width=800/>
+   <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/results.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/results.png height=800/></div></a>
 
 #### Explorer Window (Scanner only)   
 1. Explorer - all tables.
@@ -46,7 +46,7 @@
          2. ❗ = table needs some TLC (aka fixing).
       1. Open media files (uses your default applicaiton)
       1. Sort and re-order table columns
-      <img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/explorer.png width=1500/>
+   <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/expplorer.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/explorer.png width=1500/></div></a>
 
 #### Statistics Window
 1. Top section - if you're super keen, you can review the breakdown of each checked criteria against every checked content type <div><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/statistics.png width=450/></div>
