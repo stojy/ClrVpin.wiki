@@ -33,7 +33,8 @@
    1. Use the filter options (text search, content, and criteria) to find any specific table content you wna to review.
    1. Expand the table to inspect any issues.
    1. Right click the issues to get some nifty context features.. open file, show in explorer, copy path, etc.
-   <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/results.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/results.png height=800/></div></a>
+   <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/results.png">
+<img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/results.png width=800/></div></a>
 
 #### Explorer Window (Scanner only)   
 1. Explorer - all tables.
@@ -46,10 +47,12 @@
          2. ❗ = table needs some TLC (aka fixing).
       1. Open media files (uses your default applicaiton)
       1. Sort and re-order table columns
-   <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/expplorer.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/explorer.png width=1500/></div></a>
+   <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/explorer.png">
+<img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/explorer.png width=1500/></div></a>
 
 #### Statistics Window
-1. Top section - if you're super keen, you can review the breakdown of each checked criteria against every checked content type <div><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/statistics.png width=450/></div>
+1. Top section - if you're super keen, you can review the breakdown of each checked criteria against every checked content type <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/statistics.png">
+<img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/statistics.png width=450/></div></a>
     1. Format: xxx/yyy [(<size>)]: <action> www (<size>), <action> zzz (<size>)
        - xxx = tables that have matching content type for the specific criteria
        - yyy = all possible tables defined in your PinballX database file.  n/a for unknown and unsupported, i.e. since there was no corresponding database table entry.
@@ -61,7 +64,8 @@
        - xxx = count of files matching the action
        - <size> = total size of the relevant files
 1. Bottom section - when you just want a quick summary of what happened.  Information is contextual.
-   1. Scanner <div><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/statistics.png width=450/></div>
+   1. Scanner    <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/statistics.png">
+<img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/statistics.png width=450/></div></a>
       1. Totals
          - Available Tables = total number of tables defineed in your PinballX database.
          - Possible Content = (total number of tables) X (total number of possible content types)
@@ -75,7 +79,8 @@
          2. removed - files that were not required and have been removed (moved to the backup folder)
          3. renamable and removed - files that would of been fixed if the relevant 'Fix' criteria option(s) were selected.
       1. Time taken - nope, it's not broken.. it really was that quick!!
-   1. Rebuilder <div><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/statistics.png width=450/></div>
+   1. Rebuilder <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/statistics.png">
+<img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/statistics.png width=450/></div></a>
       1. Source Files - files from the source folder
          - Total                 = files that were reviewed for merging
          - Matched               = files that matched the criteria
@@ -86,6 +91,6 @@
       1. Time taken - nope, it's not broken.. it really was that quick!!
 
 #### Logs Window
-1. Very useful for inspecting and understanding why the file operations (keep, merge, move, or delete) were performed.
-   <img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/logs.png width=1500/>
+1. Very useful for inspecting and understanding why the file operations (keep, merge, move, or delete) were performed. <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/logs.png">
+<img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/logs.png width=1500/></div></a>
 
