@@ -1,5 +1,5 @@
 ### TL&DR
-- Workflow is essentially the same as [ClrMamePro](https://mamedev.emulab.it/clrmamepro/), albiet it hopefully a little easier to use.
+- Workflow is intended to be similar to the MAME equivalent tool; [ClrMamePro](https://mamedev.emulab.it/clrmamepro/), albiet it hopefully a little easier to use.
 - Hover over the controls to get some nifty help.
 - Leave 'Trainer Wheels' on to ensure no files are changed.. useful whilst you're working out how everything hangs together.
 
