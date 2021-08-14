@@ -1,13 +1,32 @@
-### Why?
-I got tired of spending countless hours maintaining my Visual Pinball collection of files (front end media, tables, backglasses, etc) every other week.
+# Why
+I got tired of spending countless hours maintaining the assorted Visual Pinball file collections (front end media, tables, backglasses, etc) every other week. What I really wanted was a [ClrMamePro](https://mamedev.emulab.it/clrmamepro/) equivalent for Visual Pinball where these tasks can be automated.
 
-What I really wanted was a [ClrMamePro](https://mamedev.emulab.it/clrmamepro/) equivalent for Visual Pinball.  Something to automate the tedius and monotonous tasks of maintaining a VP collection.
+Which gave rise to this project.. [ClrVpin](https://github.com/stojy/ClrVpin).
 
-Which gave rise to.. [ClrVpin](https://github.com/stojy/ClrVpin).
-
-### How?
+# What
 - A fast lightweight desktop application using WPF, written in c# targetting the latest .net framework (v5).
-- Tested against..
-  - Win10.  In theory though it will work against other flavours of Windows and even Linux if that's your thing.
-  - [PinballY](https://github.com/mjrgh/PinballY) using the [PinballX](https://forums.gameex.com/forums/files/file/527-pinballx/) database file(s).  In theory, will work against PinballY's native database file(s) too.
-- Effectively mapped out the manual workflows involved in maintaining the VP collectiona and then automating them.
+- Designed (and tested) for
+  - .net5 on Win10, but in theory it will work against other flavours of Windows and even Linux if that's your thing.
+  - [PinballY](https://github.com/mjrgh/PinballY) using the [PinballX](https://forums.gameex.com/forums/files/file/527-pinballx/) database file(s), but in theory will work against PinballY's native database file(s) too.
+
+# How
+Mapping out the manual workflows involved in maintaining the VP collectiona and then automating them.
+
+# Simlarities with ClrMamePro
+- Workflow
+  1. Run Scannner - connfirm your collection is 'clean' (based on your preferences)
+  1. Run Rebuilder - import new files
+  1. Re-run Scanner - clean your collection after the rebuild
+- Windows
+  1. Statistics
+  1. Results (scanner only) - with right click context menus
+  1. Logging
+
+# Differences with ClrMamePro
+- The 'source of truth' is YOUR OWN front end database(s) (e.g. from [PinballX](https://forums.gameex.com/forums/files/file/527-pinballx/)). This is primarily because unlike Mame (and the various media frontend collections), there are no agreed '.dat' files that can be used. That said,  it's worth noting this may be enhanced to include the 'google sheets' file in the (near future).
+- Windows
+  1. Material UI and dark theme
+  1. Explorer - to explorer your collection
+  1. Settings - additional Virtual Pinball specific settings
+
+
