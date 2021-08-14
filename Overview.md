@@ -23,7 +23,9 @@ Mapping out the manual workflows involved in maintaining the VP collectiona and 
   1. Logging
 
 # Differences with ClrMamePro
-- The 'source of truth' is YOUR OWN front end database(s) (e.g. from [PinballX](https://forums.gameex.com/forums/files/file/527-pinballx/)). This is primarily because unlike Mame (and the various media frontend collections), there are no agreed '.dat' files that can be used. That said,  it's worth noting this may be enhanced to include the 'google sheets' file in the (near future).
+- The 'source of truth' is YOUR OWN front end database(s) (e.g. from [PinballX](https://forums.gameex.com/forums/files/file/527-pinballx/)). This is primarily because unlike Mame (and the various media frontend collections), there are no agreed '.dat' files that can be used.
+
+  --> That said, it's worth noting this may be enhanced to (somehow) include the [google sheets](https://docs.google.com/spreadsheets/d/18edFWq2--Yw8iRX_ou3cGeQ3pAJ6zM0kWHYFWZW1fWg/edit#gid=1238562238) file in the near future (refer [Roadmap](https://github.com/stojy/ClrVpin/wiki/Roadmap))
 - Windows
   1. Material UI and dark theme
   1. Explorer - to explorer your collection
