@@ -3,8 +3,9 @@
   1. Run Scannner - confirm your collection is 'clean' (based on user preferences)
   1. Run Rebuilder - import new files.
   1. Re-run Scanner - remove any potential duplicate files from previous rebuilder stage (based on user preferences).
+- Recommend 'Trainer Wheels' is enabled for steps #2 and #3 above to confirm the proposed changes (via the log window).
 - Hover over the controls to get some nifty help.
-- Leave 'Trainer Wheels' on to ensure no files are changed.. useful whilst you're working out how everything hangs together.
+- **FILES ARE NEVER TRULY DELETED.**  Any files that are renamed, merged, or removed are always copied to the backup folder.
 
 ### Step-By-Step
 
@@ -21,11 +22,13 @@
 #### Scanner
 1. Select Scanner (big green button) and configure the scanner as required.  It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help.
    <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/settings.png height=400/></div></a>
+1. 'Multiple match preference' is particularly useful to decide the preferred action when you have multiple matching files.  For example, during your first run or after a rebuild.
 1. Select 'Start'.  Depending on how many files and how fast your PC is, this typically only takes a few seconds.
 
 #### Rebuilder
 1. Select Rebuilder and configure the rebuilder as required.  It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help.
    <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/settings.png height=400/></div></a>
+
 1. Select 'Start'.  Depending on how many files and how fast your PC is, this typically only takes a few seconds.
 
 #### Results Window
