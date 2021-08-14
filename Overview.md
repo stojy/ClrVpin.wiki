@@ -15,8 +15,8 @@ Mapping out the manual workflows involved in maintaining the VP collectiona and 
 # Simlarities with ClrMamePro
 - Workflow
   1. Run Scannner - confirm your collection is 'clean' (based on your preferences)
-  1. Run Rebuilder - import new files
-  1. Re-run Scanner - clean your collection after the rebuild
+  1. Run Rebuilder - import new files.
+  1. Re-run Scanner - remove any potential duplicate files from previous rebuilder stage (based on your preferences).
 - Windows
   1. Statistics
   1. Results (scanner only) - with right click context menus
