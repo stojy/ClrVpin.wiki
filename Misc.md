@@ -1,4 +1,4 @@
-# Miscellaneous 
+# Tidbits
 Content here isn't strictly realted to ClrVpin, but hopefully useful anyway.
 
 ## Creating POVs
