@@ -17,3 +17,16 @@ For example, some of the more common file name variations..
 Manually matching up newly downloaded content to your existing content then becomes a very tedius and time consuming task.
 
 # How
+This is a rapidly changing/improving area, so ultimately the code is the source of truth here.
+
+But in brief, there are various techniques/approaches employed to match files against database entries based on "degrees of truth" via..
+- Ignoring white space
+- Removing superfluous words and characters, e.g. "the", "_", "-", etc.
+- Converting text, e.g. roman numerals to numbers
+- Partial word matches
+- Matching against table OR content descriptions
+- Accommodating for manufacturer years that vary +/- a few years
+- Assigning matches criteria to a scoring system
+- Pixie dust
+
+At the time of writing, approximately 90% of files are correctly(!) captured via the fuzzy logic matching.  Whilst there's still some scope to improve the algorithms for the remaining 10%, it becomes an increasingly more difficult task.
