@@ -1,8 +1,8 @@
-## Scanner
-### Phase 1: Loading
+# Scanner
+## Phase 1: Loading
 1. Parse the PinballX/Y DB to extract all the tables (aka games)
 
-### Phase 2: Checking
+## Phase 2: Checking
 1. For each configured "content type" (e.g. table audio, wheel images, etc)..
    1. Enumerate all files within the the configured "content folder"
    1. For each configured "file extension", process files with matching extension..
@@ -18,7 +18,7 @@
       1. Mark file as 'unsupported' IF the check criteria is enabled.
             
 
-### Phase 3: Fixing
+## Phase 3: Fixing
 1. For each table (from the DB)..
    1. For each configured content type..
       1. For each 'hit' (matching file) AND if the fix criteria option is active..
@@ -31,17 +31,17 @@
 2. ALL renamed and deleted files are first copied to the backup folder and indexed against the current date/time.
 3. If the backup folder is empty (e.g. no fixed files), then delete the backup folder (and any sub-folders)
 
-## Rebuilder
-### Phase 1: Loading
+# Rebuilder
+## Phase 1: Loading
 1. Same as Scanner
 
-### Phase 2: Checking
+## Phase 2: Checking
 1. Effectively the same as Scanner, except..
    - the source folder is the folder specified in the rebuilder setup, i.e. NOT the folder corresponding to the configured content type.
    - Content types is limited to one.
    - Match criteria types is reduced, e.g. "unknown files" is n/a.
 
-### Phase 3: Merging
+## Phase 3: Merging
 1. For each table (from the DB)..
    1. For the single configured content type..
       1. For each 'hit' (matching file) AND if the fix criteria option is active AND if the ignore option is not relevant..
