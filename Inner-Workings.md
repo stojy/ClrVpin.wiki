@@ -12,7 +12,7 @@
             - Duplicate extension: more than 1 exact match (i.e. different file extensions)
             - Wrong case: DB description == file name igoring case
             - Table: DB TableFile == file name (minus file extension).  'TableFile' only be used for Vpin files; vpx, b2s, and pov.
-            - Fuzzy: table file or description partially matches file name.  To be extended in future release.
+            - Fuzzy: refer [Fuzzy Logic](https://github.com/stojy/ClrVpin/wiki/Fuzzy-Logic)
          1. Mark file as 'unknown' if none of the above criteia match.
    1. For files that don't match any configured extension..
       1. Mark file as 'unsupported' IF the check criteria is enabled.
