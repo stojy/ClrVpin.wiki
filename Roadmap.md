@@ -6,9 +6,8 @@
 - [x] Scanner: VP Content; table, backglass, POV, VBS, etc.
 - [x] Scanner: additional content types; flyers, instruction cards, etc
 - [x] Scanner: multiple file match options; name (existing), most recent, and largest size
-- [ ] Scanner: check for missing tables (via internet)  ⭐considering⭐
-- [ ] Scanner: check for outdated tables (via internet)
-- [ ] Scanner explorer: link to 3rd party websites for missing content
-- [ ] Scanner/Rebuilder: improve fuzzy matching features; percentage match, alterative algorithms, etc.
-- [ ] Database: update database with missing information, e.g. associate table with IPDB identifier
+- [x] Scanner/Rebuilder: implement useful fuzzy logic matching features; scoring, keyword substitution, etc.
+- [ ] Database: update database with information sourced from the internet, e.g. associate tables with IPDB, add missing tables, etc  ⭐considering⭐
+- [ ] Database: add cutom fields sourced from the internet, e.g. latest file information, links to 3rd party websites for content
+- [ ] Scanner: link to 3rd party websites for missing content (previously populated in database)
 - [ ] GitHub Events: CI build.. and some more unit test.
