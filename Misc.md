@@ -1,5 +1,5 @@
 # Tidbits
-Content here isn't strictly realted to ClrVpin, but hopefully useful anyway.
+Miscellaneous tidbits of information that whilst isn't strictly ClrVpin specific, is hopefully useful anyway.
 
 ## Creating POVs
 Invoke via a batch file
