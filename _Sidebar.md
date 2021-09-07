@@ -2,5 +2,6 @@
 * [Screenshots](https://github.com/stojy/ClrVpin/wiki/Screenshots)
 * [How To Use](https://github.com/stojy/ClrVpin/wiki/How-To-Use)
 * [Inner Workings](https://github.com/stojy/ClrVpin/wiki/Inner-Workings)
+* [Fuzzy Logic](https://github.com/stojy/ClrVpin/wiki/Fuzzy-Logic)
 * [Misc](https://github.com/stojy/ClrVpin/wiki/misc)
 * [Roadmap](https://github.com/stojy/ClrVpin/wiki/Roadmap)
