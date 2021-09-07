@@ -7,6 +7,11 @@
 - Hover over the controls to get some nifty help.
 - **FILES ARE NEVER TRULY DELETED.**  Any files that are renamed, merged, or removed are always copied to the backup folder.
 
+### Typical Use Case
+- Download your new/updated content into folders with matching names, e.g. "launch audio", "backglasses", etc.
+- Run re-builder over each content type (aka folder) one at a time (initially with trainer wheel on to confirm the desired behaviour)
+- Run scanner over all content types at once.
+
 ### Step-By-Step
 
 #### Installation and Setup
