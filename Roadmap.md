@@ -1,4 +1,4 @@
-### Milestones
+# Milestones
 - [x] Scanner: Frontend media; table video, backglass video, table audio, launch audio, and wheels
 - [x] Installer: msi double click installer
 - [x] Wiki: provide some useful info
