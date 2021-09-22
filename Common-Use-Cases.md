@@ -18,7 +18,7 @@
   - Results: using the filter options, review the missing items for each table
   - Explorer: select the icons to open the content (e.g. tables, graphics, video, sounds, etc)
 
-## #4 - Removing Unused Files
+# #4 - Removing Unused Files
 - Run scanner to remove unused files..
   - Unknown files: files that don't match any record in the database
   - Unsupported files: files that match records in the database, but are not needed (e.g. duplicates, backups, etc)
