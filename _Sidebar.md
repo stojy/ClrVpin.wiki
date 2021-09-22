@@ -5,6 +5,6 @@
   * [Common Use Cases](https://github.com/stojy/ClrVpin/wiki/common-use-cases)
   * [Step By Step](https://github.com/stojy/ClrVpin/wiki/step-by-step)
 * [Inner Workings](https://github.com/stojy/ClrVpin/wiki/Inner-Workings)
-* [Fuzzy Logic](https://github.com/stojy/ClrVpin/wiki/Fuzzy-Logic)
+  * [Fuzzy Logic](https://github.com/stojy/ClrVpin/wiki/Fuzzy-Logic)
 * [Misc](https://github.com/stojy/ClrVpin/wiki/misc)
 * [Roadmap](https://github.com/stojy/ClrVpin/wiki/Roadmap)
