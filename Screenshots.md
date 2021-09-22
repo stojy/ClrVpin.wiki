@@ -23,6 +23,9 @@ A picture is worth thousand words.
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/statistics.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/statistics.png width=600/></div></a>
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/logs.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/logs.png width=700/></div></a>
 
+# Progress
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/progress.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/progress.png width=700/></div></a>
+
 # About
 <a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about.png height=400/></a>
 
