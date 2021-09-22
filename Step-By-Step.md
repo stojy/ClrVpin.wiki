@@ -1,6 +1,4 @@
-# Step-By-Step
-
-## Installation and Setup
+# Installation and Setup
 1. Install the latest version from the [releases](https://github.com/stojy/ClrVpin/releases) page.
 1. Run the application via the Start Menu short cut.<br/>
    <img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/home.png width=350/>
@@ -10,19 +8,19 @@
    <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/settings.png height=600/></div></a>
 1. Back to the home page (the settings are saved automatically).
 
-## Scanner
+# Scanner
 1. Select Scanner (big green button) and configure the scanner as required.  It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help.
    <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/settings.png height=400/></div></a>
 1. 'Multiple match preference' is particularly useful to decide the preferred action when you have multiple matching files.  For example, during your first run or after a rebuild.
 1. Select 'Start'.  Depending on how many files and how fast your PC is, this typically only takes a few seconds.
 
-## Rebuilder
+# Rebuilder
 1. Select Rebuilder and configure the rebuilder as required.  It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help.
    <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/settings.png height=400/></div></a>
 
 1. Select 'Start'.  Depending on how many files and how fast your PC is, this typically only takes a few seconds.
 
-## Results Window
+# Results Window
 1. For each table with matches..
    1. Scanner - tables with issues and fixes.
    1. Rebuilder - tables with merges
@@ -33,7 +31,7 @@
    <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/results.png">
 <img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/results.png width=800/></div></a>
 
-## Explorer Window (Scanner only)   
+# Explorer Window (Scanner only)   
 1. Explorer - all tables.
       1. Lists ALL of the tables referenced in your front end database.
       2. Links to the IPDB entry if either entries exist in the DB..
@@ -47,7 +45,7 @@
    <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/explorer.png">
 <img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/explorer.png width=1500/></div></a>
 
-## Statistics Window
+# Statistics Window
 1. Top section - if you're super keen, you can review the breakdown of each checked criteria against every checked content type <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/statistics.png">
 <img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/statistics.png width=450/></div></a>
     1. Format: xxx/yyy [(<size>)]: <action> www (<size>), <action> zzz (<size>)
@@ -87,7 +85,6 @@
          - Ignored = files that were NOT merged, i.e. didn't match OR matched but fell foul of the ignore criteria
       1. Time taken - nope, it's not broken.. it really was that quick!!
 
-## Logs Window
+# Logs Window
 1. Very useful for inspecting and understanding why the file operations (keep, merge, move, or delete) were performed. <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/logs.png">
 <img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/logs.png width=1500/></div></a>
-
