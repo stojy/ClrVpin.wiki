@@ -1,7 +1,7 @@
 * [Overview](https://github.com/stojy/ClrVpin/wiki/Overview)
 * [Screenshots](https://github.com/stojy/ClrVpin/wiki/Screenshots)
 * [How To Use](https://github.com/stojy/ClrVpin/wiki/How-To-Use)
-  * [TL&DR](https://github.com/stojy/ClrVpin/wiki/TLDR)
+  * [TL&DR](https://github.com/stojy/ClrVpin/wiki/TL&DR)
   * [Common Use Cases](https://github.com/stojy/ClrVpin/wiki/common-use-cases)
   * [Step By Step](https://github.com/stojy/ClrVpin/wiki/step-by-step)
 * [Inner Workings](https://github.com/stojy/ClrVpin/wiki/Inner-Workings)
