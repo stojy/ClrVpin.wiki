@@ -1,6 +1,7 @@
 * [Overview](https://github.com/stojy/ClrVpin/wiki/Overview)
 * [Screenshots](https://github.com/stojy/ClrVpin/wiki/Screenshots)
 * [How To Use](https://github.com/stojy/ClrVpin/wiki/How-To-Use)
+  * [TL&DR](https://github.com/stojy/ClrVpin/wiki/How-To-Use_TLDR)
 * [Inner Workings](https://github.com/stojy/ClrVpin/wiki/Inner-Workings)
 * [Fuzzy Logic](https://github.com/stojy/ClrVpin/wiki/Fuzzy-Logic)
 * [Misc](https://github.com/stojy/ClrVpin/wiki/misc)
