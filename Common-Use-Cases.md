@@ -1,4 +1,3 @@
-# Common Use Cases
 ## #1 - Merging New Content
 - Download your new content into separate folders.  Ideally name the folders to match the content type so ClrVpin will automatically assign the content type when merging (next step), e.g. "launch audio", "backglasses", "tables", etc.
 - Run re-builder over each content type (aka folder) to merge the content.  Recommend this is done as a 2 pass..
