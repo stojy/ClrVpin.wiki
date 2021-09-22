@@ -1,4 +1,4 @@
-## #1 - Merging New Content
+# #1 - Merging New Content
 - Download your new content into separate folders.  Ideally name the folders to match the content type so ClrVpin will automatically assign the content type when merging (next step), e.g. "launch audio", "backglasses", "tables", etc.
 - Run re-builder over each content type (aka folder) to merge the content.  Recommend this is done as a 2 pass..
   - 1st pass: trainer wheel ON to confirm the merging behaviour works as desired.
@@ -7,11 +7,11 @@
   - 1st pass: trainer wheel ON to confirm the fix behaviour works as desired.
   - 2nd pass: train wheels OFF to do the actual fix.
 
-## #2 - Renamed Database Table
+# #2 - Renamed Database Table
 - After a table (or description) is renamed in the database (e.g. via PinballY edit table information).
 - Run scanner to fix (rename) the existing content to match.
 
-## #3 - Audit Collection
+# #3 - Audit Collection
 - With trainer wheels ON, run scanner with all relevant content types selected.
 - Examine the output windows to review the audit:
   - Statistics: review totals of missing files, percentage missing, etc.
