@@ -11,16 +11,18 @@
 - The content identified during the audit will be fixed, e.g. files renamed, redundant files moved to backup folder, etc.
 
 # #3 - Merging New Content
-- Download your new content into separate folders.  Ideally name the folders to match the content type so ClrVpin will automatically assign the content type when merging (next step), e.g. "launch audio", "backglasses", "tables", etc.
+- Download your new content into separate folders based on the content type.  Ideally name the folders to match the content type so ClrVpin will automatically assign the content type when merging (next step), e.g. "launch audio", "backglasses", "tables", etc.
 - Step 1: run re-builder for new table (.vpx).  Recommend this is done as a 2 pass..
   - 1st pass: trainer wheel ON to confirm the merging behaviour works as desired.
   - 2nd pass: trainer wheels OFF to do the actual merge. 
 - Step 2: review the remaining files that weren't merged..
   - Unwanted tables: delete the files manually
   - Unmatched tables: rename the files manually to match the table description.  Ideally, these should be few as the 'fuzzy matching' logic will take care of the common mismatch scenarios (refer [here](https://github.com/stojy/ClrVpin/wiki/Fuzzy-Logic))
-  - New tables:
-    - Move the files manually to the 'table' installation folder.
-    - Run your frontend (e.g. PinballY) to add the tables to your database.
+  - New tables: manually run the usual workflow for importing new table files..
+    - Not essential, but highly recommende to rename the file in the 'standard' format: "<table> (<manufacturer> <year>).vpx"
+      e.g. "4 Queens (Bally 1970).vpx"
+    - Move the files manually into the 'table' installation folder.
+    - Run your frontend (e.g. PinballY) to add the tables to your database.  For recreation tables, recommend using a tool that harvests information from [IPDB](https://www.ipdb.org/search.pl)
 - Step 3: run re-builder for all other content types, e.g. launch audio, wheels, backglasses, etc.
 
 # #4 - Manually Updating Database (Advanced Users)
