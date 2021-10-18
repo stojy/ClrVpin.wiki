@@ -19,7 +19,7 @@
   - Unwanted tables: delete the files manually
   - Unmatched tables: rename the files manually to match the table description.  Ideally, these should be few as the 'fuzzy matching' logic will take care of the common mismatch scenarios (refer [here](https://github.com/stojy/ClrVpin/wiki/Fuzzy-Logic))
   - New tables: manually run the usual workflow for importing new table files..
-    - Not essential, but highly recommende to rename the file in the 'standard' format: "<table> (<manufacturer> <year>).vpx"
+    - Not essential, but recommended to rename the file in the 'standard' format: "<table> (<manufacturer> <year>).vpx"
       e.g. "4 Queens (Bally 1970).vpx"
     - Move the files manually into the 'table' installation folder.
     - Run your frontend (e.g. PinballY) to add the tables to your database.  For recreation tables, recommend using a tool that harvests information from [IPDB](https://www.ipdb.org/search.pl)
