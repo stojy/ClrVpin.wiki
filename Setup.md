@@ -5,4 +5,4 @@ With one small caveat..
 <br/><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/missing%20.net.png"><img src="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/missing%20.net.png" height=200></a>
 
 1. After selecting yes, you will be directed to a Microsoft download page where you need to download the "desktop" version as per below.
-<a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/download%20.net.png"><img src="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/download%20.net.png" height=400></a>
+<br/><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/download%20.net.png"><img src="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/download%20.net.png" height=400></a>
