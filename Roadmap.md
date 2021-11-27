@@ -7,7 +7,7 @@
 - [x] Scanner: additional content types; flyers, instruction cards, etc
 - [x] Scanner: multiple file match options; name (existing), most recent, and largest size
 - [x] Scanner/Rebuilder: implement useful fuzzy logic matching features; scoring, keyword substitution, etc.
-- [ ] Database: update database with information sourced from the internet, e.g. associate tables with IPDB, add missing tables, etc  ⭐considering⭐
-- [ ] Database: add cutom fields sourced from the internet, e.g. latest file information, links to 3rd party websites for content
+- [ ] Online Database: update database with information sourced from the internet, e.g. associate tables with IPDB, add missing tables, etc  ⭐in progress⭐
+- [ ] Online Database: add cutom fields sourced from the internet, e.g. latest file information, links to 3rd party websites for content
 - [ ] Scanner: link to 3rd party websites for missing content (previously populated in database)
 - [ ] GitHub Events: CI build.. and some more unit test.
