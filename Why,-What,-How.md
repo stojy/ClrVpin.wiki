@@ -6,7 +6,7 @@ Which gave rise to this project.. ClrVpin.
 # What
 - Manage your entire pinball collection based on the PInballX (or PinballY) database file(s)
 - A fast, lightweight, and modern desktop application written entirely in WPF using c# and targetting the latest v6 .net.
-- A 10% open source solution that runs anonymously (i.e. not account required)
+- A 100% open source solution that runs anonymously (i.e. not account required)
 - [PinballY](https://github.com/mjrgh/PinballY) friendly (the open source equivalent of PinballX)
 
 # How
