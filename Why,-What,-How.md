@@ -4,10 +4,10 @@ I got tired of spending countless hours maintaining the assorted Visual Pinball 
 Which gave rise to this project.. ClrVpin.
 
 # What
-- A fast lightweight desktop application using WPF, written in c# targetting the latest .net framework (v5).
-- Designed (and tested) for
-  - .net5 on Win10, but in theory it will work against other flavours of Windows and even Linux if that's your thing.
-  - PinballY using the PinballX database file(s), but in theory will work against PinballY's native database file(s) too.
+- Manage your entire pinball collection based on the PInballX (or PinballY) database file(s)
+- A fast, lightweight, and modern desktop application written entirely in WPF using c# and targetting the latest v6 .net.
+- Open source solution that runs anonymously (i.e. not account required)
 
 # How
-Mapping out the manual workflows involved in maintaining the VP collectiona and then automating them.
+- Map out the manual journey/workflows involved in maintaining the VP collectiona
+- Automate it to remove all the tiresome manual steps
