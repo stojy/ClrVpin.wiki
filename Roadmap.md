@@ -7,7 +7,8 @@
 - [x] Scanner: additional content types; flyers, instruction cards, etc
 - [x] Scanner: multiple file match options; name (existing), most recent, and largest size
 - [x] Scanner/Rebuilder: implement useful fuzzy logic matching features; scoring, keyword substitution, etc.
-- [ ] Importer: update local database with information sourced from the internet, e.g. associate tables with IPDB, add missing tables, etc  ⭐in progress⭐
+- [x] Importer: import VPS from the internet, fix/amend feed as required, navigate content, link to 3rd party sites, and allow user filtering
+- [ ] Importer: update local database with information sourced from the internet, e.g. associate tables with IPDB, add missing tables, etc ⭐next⭐
 - [ ] Importer: update local database with cutom fields sourced from the internet, e.g. latest file information, links to 3rd party websites for content
 - [ ] Scanner: link to 3rd party websites for missing content (previously populated in database)
 - [ ] GitHub Events: CI build.. and some more unit test.
