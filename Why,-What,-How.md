@@ -8,7 +8,7 @@ Several reasons..
 
 ***What I really wanted was a ClrMamePro equivalent for Visual Pinball where these tasks can be automated.  But written as an open source solution (which incidentally ClrMamePro is not)***.
 
-Which has thus given birth to this project.. ***ClrVpin***
+Which has thus given birth to this project.. [ClrVpin](https://github.com/stojy/ClrVpin)
 
 # What
 - Manages your entire pinball collection based on these databases..
