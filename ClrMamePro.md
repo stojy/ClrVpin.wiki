@@ -1,18 +1,24 @@
 ## Simlarities
+- Naming
+  1. Scanner - clean collection
+  2. Rebuilder - import content to collection
+  3. Importer - check for online content
 - Workflow
   1. Run Scannner - confirm your collection is 'clean' (based on user preferences)
   1. Run Rebuilder - import new files.
   1. Re-run Scanner - remove any potential duplicate files from previous rebuilder stage (based on user preferences).
-- Windows
+- Windowing
   1. Statistics
   1. Results (scanner only) - with right click context menus
   1. Logging
 
 ## Differences
-- The 'source of truth' is YOUR OWN front end database(s) (e.g. from [PinballX](https://forums.gameex.com/forums/files/file/527-pinballx/)). This is primarily because unlike Mame (and the various media frontend collections), there are no agreed '.dat' files that can be used.
-
-  --> That said, it's worth noting this may be enhanced to (somehow) include the [google sheets](https://docs.google.com/spreadsheets/d/18edFWq2--Yw8iRX_ou3cGeQ3pAJ6zM0kWHYFWZW1fWg/edit#gid=1238562238) file in the near future (refer [Roadmap](https://github.com/stojy/ClrVpin/wiki/Roadmap))
+- The 'source of truth' are NOT dat files containing file checksums.  This would be great if it were, but alas such a thing does not exist in the Visual Pinball world  (yet!).
+- Instead the source of truth is two fold..
+  1. [PinballY (open source)](https://github.com/mjrgh/PinballY) or [Visual Pinball X (open source)](https://github.com/vpinball/vpinball) database file(s) - automatically maintained as you add/remove/update tables via the front end.
+  2. [VPS](https://www.facebook.com/VPSheet) database - meticulously maintained (by others) to track online pinball content submissions.
 - Windows
-  1. Material UI and dark theme
+  1. More 'modern' google material UI framework in dark theme/mode.
   1. Explorer - to explorer your collection
   1. Settings - additional Virtual Pinball specific settings
+  1. Importer - navigate throughout the online world (courtesdy of [VPS](https://www.facebook.com/VPSheet)) to check updated content.
