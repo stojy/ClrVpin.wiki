@@ -13,7 +13,7 @@
   1. Logging
 
 ## Differences
-- ***ClrVpin DOES NOT update the ROMs, i.e. it does not re-creat the ROM management functionality of ClrMamePro***  This is a deliberate decision as their is no need to maintain ROM files when so many Mame related tools already exist.
+- ***ClrVpin DOES NOT update the ROMs***  This is a deliberate decision as their is no need to update/maintain ROM files when so many existing Mame related tools perform this job (e.g. ClrMamePro, romcmp, etc).
 - The 'source of truth' are NOT dat files containing file checksums.  This would be great if it were, but alas such a thing does not exist in the Visual Pinball world  (yet!).
 - Instead the source of truth is two fold..
   1. [PinballY (open source)](https://github.com/mjrgh/PinballY) or [Visual Pinball X (open source)](https://github.com/vpinball/vpinball) database file(s) - automatically maintained as you add/remove/update tables via your pteferref front end application.
