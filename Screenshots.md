@@ -2,13 +2,13 @@
      - github's md to html conversion strips out most 'harmful' items including.. embedded styling, target="_blank" open in new window, proportional image resizing, etc :(
 -->
 
-A picture is worth thousand words.
+A picture is worth a thousand words.
 
 # Home
 <a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/home.png"><img src="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/home.png" height=400></a>
 
 # Settings
-<a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/settings.png height=600/></a>
+<a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/settings/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/settings/settings.png height=600/></a>
 
 # Scanner
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/settings.png height=400/></div></a>
@@ -23,11 +23,15 @@ A picture is worth thousand words.
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/statistics.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/statistics.png width=600/></div></a>
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/logs.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/logs.png width=700/></div></a>
 
-# Progress
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/progress.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/progress.png width=700/></div></a>
+# Importer
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/results.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/results.png width=600/></div></a>
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/statistics.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/statistics.png width=600/></div></a>
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/logs.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/logs.png width=700/></div></a>
 
 # About
-<a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about.png height=400/></a>
+<a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/about.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/about.png height=400/></a>
+<a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/donate.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/donate.png height=400/></a>
+<a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/thanks.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/thanks.png height=400/></a>
 
-# Donate
-<a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/donate.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/donate.png height=400/></a>
+# Progress
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/progress.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/progress.png width=700/></div></a>
