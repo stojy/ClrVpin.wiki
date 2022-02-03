@@ -8,17 +8,32 @@
    <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/settings.png height=600/></div></a>
 1. Back to the home page (the settings are saved automatically).
 
-# Scanner
-1. Select Scanner (big green button) and configure the scanner as required.  It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help.
+# 1. Scanner
+1. Select "Scanner" (big green button) and configure the scanner as required.  It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help.
    <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/settings.png height=400/></div></a>
 1. 'Multiple match preference' is particularly useful to decide the preferred action when you have multiple matching files.  For example, during your first run or after a rebuild.
 1. Select 'Start'.  Depending on how many files and how fast your PC is, this typically only takes a few seconds.
 
-# Rebuilder
-1. Select Rebuilder and configure the rebuilder as required.  It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help.
+# 2. Rebuilder
+1. Select "Rebuilder" and configure the rebuilder as required.  It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help.
    <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/settings.png height=400/></div></a>
 
-1. Select 'Start'.  Depending on how many files and how fast your PC is, this typically only takes a few seconds.
+# 3. Importer
+1. Select "Importer" to initiate VPS content.  This will make a call to the VPS site.
+   <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/results.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/results.png height=400/></div></a>
+2. Results window..
+   1. Criteria (LHS panel)
+      - Filter the content based on useful criteria, e.g. exclude original, update date range, manufacturer date range, etc.
+      - Sort results by clicking table header
+   2. Hardware (centre top panel)
+       - Navigate to IPDB for further table info.
+    3. Software (top RHS panel)
+       - Summary information for the content contained in this table
+    4. Files (centre lower panel
+       - Select desired content type via the tab menu.  If a type is disabled this is because there is no available content.
+       - Check for desired author, version, last update time, etc
+       - Click green button(s) to open the browser to the web site hosting the content.   
+
 
 # Results Window
 1. For each table with matches..
@@ -30,6 +45,7 @@
    1. Right click the issues to get some nifty context features.. open file, show in explorer, copy path, etc.
    <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/results.png">
 <img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/results.png width=800/></div></a>
+
 
 # Explorer Window (Scanner only)   
 1. Explorer - all tables.
