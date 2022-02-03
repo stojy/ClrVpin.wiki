@@ -1,7 +1,18 @@
-- The workflow is deliberately intended to be similar to the MAME equivalent tool; [ClrMamePro](https://mamedev.emulab.it/clrmamepro/), albiet it hopefully a little simpler.
-  1. Run Scannner - confirm your collection is 'clean' (based on user preferences)
-  1. Run Rebuilder - import new files.
-  1. Re-run Scanner - remove any potential duplicate files from previous rebuilder stage (based on user preferences).
-- Recommend 'Trainer Wheels' is enabled for steps #2 and #3 above to confirm the proposed changes (via the log window).
-- Hover over the controls to get some nifty help.
-- ***FILES ARE NEVER TRULY DELETED.***  Any files that are renamed, merged, or removed are always copied to the backup folder.
+The workflow is deliberately intended to be similar to the MAME equivalent tool; [ClrMamePro](https://mamedev.emulab.it/clrmamepro/), albiet it hopefully more featured and simpler.
+
+###  1. Clean Your Collection
+- Run "Scannner" to confirm your collection is 'clean' (based on user preferences).
+
+###  2. Download New Content
+- Run "Importer" to check for update content.
+- Click through on updated content to download the updates from the various web sites.
+- Unzip content into appropriate folders, e.g. .\tables, .\backglasses, .\wheels, etc.
+
+###  3. Import New Content To Your Collection
+- Run "Rebuilder" to add new content to your collection.
+- Run "Scanner" to ensure your collection remains clean.  e.g. remove duplicate files.
+
+### General Notes
+- ***FILES ARE NEVER TRULY DELETED.***  Any files that are renamed, merged, or removed are ***always*** copied to the backup folder.
+- Recommend enabling 'Trainer Wheels' on the first pass to confirm (via the log window) that the proposed changes are acceptable 
+- For extra instructions you can hover over the various controls to get further help.
