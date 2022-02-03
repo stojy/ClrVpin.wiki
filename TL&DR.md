@@ -4,4 +4,4 @@
   1. Re-run Scanner - remove any potential duplicate files from previous rebuilder stage (based on user preferences).
 - Recommend 'Trainer Wheels' is enabled for steps #2 and #3 above to confirm the proposed changes (via the log window).
 - Hover over the controls to get some nifty help.
-- **FILES ARE NEVER TRULY DELETED.**  Any files that are renamed, merged, or removed are always copied to the backup folder.
+- ***FILES ARE NEVER TRULY DELETED.***  Any files that are renamed, merged, or removed are always copied to the backup folder.
