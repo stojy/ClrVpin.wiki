@@ -1,4 +1,4 @@
-- The workflow is deliberately intended to be similar to the MAME equivalent tool; [ClrMamePro](https://mamedev.emulab.it/clrmamepro/), albiet it hopefully a little easier to use.
+- The workflow is deliberately intended to be similar to the MAME equivalent tool; [ClrMamePro](https://mamedev.emulab.it/clrmamepro/), albiet it hopefully a little simpler.
   1. Run Scannner - confirm your collection is 'clean' (based on user preferences)
   1. Run Rebuilder - import new files.
   1. Re-run Scanner - remove any potential duplicate files from previous rebuilder stage (based on user preferences).
