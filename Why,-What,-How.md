@@ -12,8 +12,8 @@ Which has thus given birth to this project.. [ClrVpin](https://github.com/stojy/
 
 # What
 - Manages your entire pinball collection based on these databases..
-  - Your personal PinballX (or PinballY) database file(s)
-  - VPS database
+  - Your personal PinballY (or PinballX) database file(s)
+  - VPS online database
 - A fast, lightweight, and modern desktop application written entirely in WPF using c# and targetting the latest v6 .net.
 - A 100% open source solution that runs anonymously (i.e. no account signups required)
 - [PinballY](https://github.com/mjrgh/PinballY) friendly (the open source equivalent of PinballX)
