@@ -1,4 +1,9 @@
-# #1 - Audit Collection
+# #1 - Check For New Content and Download
+- Run Importer with the desired filtering to check for updated content
+- Some useful filtering examples.. date range (auto-saved between runs), manufacturer, table name, year of manufacturer, etc.
+- Can be used by anyone irrepective of what front end they are using (e.g. PinballY, PinballX, PinUp Popper, etc)
+
+# #2 - Audit Collection
 - With trainer wheels ON, run scanner with relevant content types selected.
 - Examine the output windows to review the audit:
   - Statistics: review totals of missing files, percentage missing, etc.
@@ -6,11 +11,11 @@
   - Explorer: click the icons to open the content (e.g. tables, graphics, video, sounds, etc)
   - Logs: examine in detail why content has been marked as dirty or missing.
 
-# #2 - Clean Collection
+# #3 - Clean Collection
 - With trainer wheels OFF, run scanner with relevant content types selected.
 - The content identified during the audit will be fixed, e.g. files renamed, redundant files moved to backup folder, etc.
 
-# #3 - Merging New Content
+# #4 - Merging New Content
 - Download your new content into separate folders based on the content type.  Ideally name the folders to match the content type so ClrVpin will automatically assign the content type when merging (next step), e.g. "launch audio", "backglasses", "tables", etc.
 - Step 1: run re-builder on content type 'tables'
   - Recommend this is done as a 2 pass..
@@ -25,6 +30,6 @@
     - Run your frontend (e.g. PinballY) to add the tables to your database.  For recreation tables, recommend using a tool that harvests information from  [IPDB](https://www.ipdb.org/search.pl)
 - Step 3: run re-builder for ALL other content types, e.g. launch audio, wheels, backglasses, etc.
 
-# #4 - Manually Updating Database (Advanced Users)
+# #5 - Manually Updating Database (Advanced Users)
 - If you manually update your database (i't an xml file) to change the with table/game name or description.
 - Run scanner to fix (rename) the existing content files to match the updated database entries.
