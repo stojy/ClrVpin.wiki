@@ -29,9 +29,9 @@ A picture is worth a thousand words.
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/logs.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/logs.png width=700/></div></a>
 
 # About
-<a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/about.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/about.png height=400/></a>
-<a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/donate.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/donate.png height=400/></a>
-<a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/thanks.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/thanks.png height=400/></a>
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/about.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/about.png height=400/></div></a>
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/donate.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/donate.png height=400/></div></a>
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/thanks.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/thanks.png height=400/></div></a>
 
 # Progress
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/progress.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/progress.png width=700/></div></a>
