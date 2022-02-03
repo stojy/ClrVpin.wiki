@@ -1,7 +1,11 @@
 # #1 - Check For New Content and Download
-- Run Importer with the desired filtering to check for updated content
-- Some useful filtering examples.. date range (auto-saved between runs), manufacturer, table name, year of manufacturer, etc.
-- Can be used by anyone irrepective of what front end they are using (e.g. PinballY, PinballX, PinUp Popper, etc)
+- Run Importer with the desired filtering to check for updated content.  Examples..
+  - Exclude 'original' table authors, i.e. if you prefer just the commercial released tables
+  - Last updated date range, e.g. last 2 weeks
+  - Year of manufacturer range, e.g. if you're only interested in modern pinball tables
+  - Table name, e.g. if you're looking for a favourite table
+  - etc
+- ***This function can be used by anyone irrepective of what front end they are using (e.g. PinballY, PinballX, PinUp Popper, etc).***
 
 # #2 - Audit Collection
 - With trainer wheels ON, run scanner with relevant content types selected.
