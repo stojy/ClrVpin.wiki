@@ -19,5 +19,5 @@ Which has thus given birth to this project.. [ClrVpin](https://github.com/stojy/
 - [PinballY](https://github.com/mjrgh/PinballY) friendly (the open source equivalent of PinballX)
 
 # How
-- Map out all aspect sof the the manual journey/workflows involved in maintaining the VP collectiona
-- Automate the manual workflows to remove all the tiresome stuff
+- Map out all aspects of the the manual journey/workflows involved in maintaining the VP collections.
+- Automate the manual workflows to remove all the tiresome and with prone stuff.
