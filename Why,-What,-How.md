@@ -6,7 +6,7 @@ Several reasons..
    - Not 'smart enough' to handle the non-standardized naming conventions used by table/content authors (e.g. versioning, authors initials, versioning, spaces, etc)
    - Not anonymous as they require account registration.  Some of which are also monetized 😞
 
-***What I really wanted was a ClrMamePro equivalent for Visual Pinball where these tasks can be automated.  But written as an open source solution (which incidentally ClrMamePro is not)***.
+***What I really wanted was a ClrMamePro equivalent for Visual Pinball where these tasks can be automated.  But written as an open source solution (unlike ClrMamePro)***.
 
 Which has thus given birth to this project.. [ClrVpin](https://github.com/stojy/ClrVpin)
 
