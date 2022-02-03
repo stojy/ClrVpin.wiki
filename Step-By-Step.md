@@ -102,5 +102,5 @@
       1. Time taken - nope, it's not broken.. it really was that quick!!
 
 # Logs Window
-1. Very useful for inspecting and understanding why the file operations (keep, merge, move, or delete) were performed. <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/logs.png">
+Very useful for inspecting and understanding why the file operations (keep, merge, move, or delete) were performed. <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/logs.png">
 <img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/logs.png width=1500/></div></a>
