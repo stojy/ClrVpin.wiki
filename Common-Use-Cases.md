@@ -5,7 +5,7 @@
   - Year of manufacturer range, e.g. if you're only interested in modern pinball tables
   - Table name, e.g. if you're looking for a favourite table
   - etc
-- ***This function can be used by anyone irrepective of what front end is used (e.g. PinballY, PinballX, PinUp Popper, etc).***
+- ***This function can be used by anyone irrepective of what front end is used (e.g. PinballY, PinballX, PinUp Popper, etc). But of course I would strongly recommend an open source solution such as [Pinball Y](https://github.com/mjrgh/PinballY) versus a propietary solution.***
 
 # #2 - Audit Collection
 - With trainer wheels ON, run scanner with relevant content types selected.
