@@ -1,7 +1,9 @@
 The workflow is deliberately intended to be similar to the MAME equivalent tool; [ClrMamePro](https://mamedev.emulab.it/clrmamepro/), albiet it hopefully more featured and simpler.
 
 ###  1. Clean Your Collection
-- Run "Scannner" to confirm your collection is 'clean' (based on user preferences).
+- Run "Scannner" with trainer wheels to confirm your collection is 'clean' (based on user preferences).
+- Run "Scanner" _without_ trainer wheels to clean the colleciton.
+- Optionally navigate through your collection to open content and/or view them in explorer
 
 ###  2. Download New Content
 - Run "Importer" to check for update content.
