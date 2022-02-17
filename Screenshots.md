@@ -2,7 +2,7 @@
      - github's md to html conversion strips out most 'harmful' items including.. embedded styling, target="_blank" open in new window, proportional image resizing, etc :(
 -->
 
-A picture is worth a thousand words.
+A picture is worth a thousand words. 
 
 # Home
 <a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/home.png"><img src="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/home.png" height=400></a>
