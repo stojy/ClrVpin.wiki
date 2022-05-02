@@ -35,3 +35,6 @@ A picture is worth a thousand words.
 
 # Progress
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/progress.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/progress.png width=700/></div></a>
+
+# Upgrade
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/new_version_available.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/new_version_available.png height=450/></div></a>
