@@ -11,7 +11,7 @@
 - With trainer wheels ON, run scanner with relevant content types selected.
 - Examine the output windows to review the audit:
   - Statistics: review totals of missing files, percentage missing, etc.
-  - Results: using the filter options, review the missing items for each table
+  - Results: using the filter criteria, review the missing items for each table
   - Explorer: click the icons to open the content (e.g. tables, graphics, video, sounds, etc)
   - Logs: examine in detail why content has been marked as dirty or missing.
 

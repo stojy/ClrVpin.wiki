@@ -5,7 +5,7 @@
 - [x] Rebuilder: import new files from another folder
 - [x] Scanner: VP Content; table, backglass, POV, VBS, etc.
 - [x] Scanner: additional content types; flyers, instruction cards, etc
-- [x] Scanner: multiple file match options; name (existing), most recent, and largest size
+- [x] Scanner: multiple file match criteria; name (existing), most recent, and largest size
 - [x] Scanner/Rebuilder: implement useful fuzzy logic matching features; scoring, keyword substitution, etc.
 - [x] Importer: import VPS from the internet, fix/amend feed as required, navigate content, link to 3rd party sites, and allow user filtering
 - [ ] Importer: update local database.. add settings screen to setup criteria checks (e.g. enable fuzzy logic), e.g. associate DB tables with IPDB and VPS links   ⭐considering⭐

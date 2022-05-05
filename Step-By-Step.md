@@ -40,7 +40,7 @@
    1. Scanner - tables with issues and fixes.
    1. Rebuilder - tables with merges
 1. Usage..
-   1. Use the filter options (text search, content, and criteria) to find any specific table content you wna to review.
+   1. Use the filter criteria (text search, content, and criteria) to find any specific table content you wna to review.
    1. Expand the table to inspect any issues.
    1. Right click the issues to get some nifty context features.. open file, show in explorer, copy path, etc.
    <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/results.png">
@@ -68,7 +68,7 @@
        - xxx = tables that have matching content type for the specific criteria
        - yyy = all possible tables defined in your PinballX database file.  n/a for unknown and unsupported, i.e. since there was no corresponding database table entry.
        - <action> = either..
-         - ignored = files that were ignored, e.g. for rebuilder didn't satisfy the 'ignore options' 
+         - ignored = files that were ignored, e.g. for rebuilder didn't satisfy the 'ignore criteria' 
          - renamed = files that were incorrectly named and have been renamed
          - removed = files that were not required and have been removed
          - merged  = files that were added (rebuilder only)
