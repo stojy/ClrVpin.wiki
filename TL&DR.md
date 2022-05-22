@@ -7,7 +7,9 @@ The workflow is deliberately intended to be similar to the MAME equivalent tool;
 
 ###  2. Download New Content
 - Run "Importer" to check for update content.
-- Click through on updated content to download the updates from the various web sites.
+- Select 'fuzzy matching' to check online content against your local content (PinballX/Y database format only)
+- Use filters on the LHS to show missing and/or updated content.
+- Click content on the RHS to download the updates from the various web sites.
 - Unzip content into appropriate folders, e.g. .\tables, .\backglasses, .\wheels, etc.
 
 ###  3. Import New Content To Your Collection
@@ -15,6 +17,6 @@ The workflow is deliberately intended to be similar to the MAME equivalent tool;
 - Run "Scanner" to ensure your collection remains clean.  e.g. remove duplicate files.
 
 ### General Notes
-- ***FILES ARE NEVER TRULY DELETED.***  Any files that are renamed, merged, or removed are ***always*** copied to the backup folder.
+- ***FILES ARE NEVER ACTUALLY DELETED.***  Any files that are renamed, merged, or removed are ***always*** copied to the backup folder.
 - Recommend enabling 'Trainer Wheels' on the first pass to confirm (via the log window) that the proposed changes are acceptable 
 - For extra instructions you can hover over the various controls to get further help.
