@@ -8,6 +8,7 @@
 - [x] Scanner: multiple file match criteria; name (existing), most recent, and largest size
 - [x] Scanner/Rebuilder: implement useful fuzzy logic matching features; scoring, keyword substitution, etc.
 - [x] Importer: import VPS from the internet, fix/amend feed as required, navigate content, link to 3rd party sites, and allow user filtering
-- [ ] Importer: update local database.. add settings screen to setup criteria checks (e.g. enable fuzzy logic), e.g. associate DB tables with IPDB and VPS links   ⭐considering⭐
+- [x] GitHub Events: CI build.. and some more unit test.
+- [x] Importer: match against local database.. add settings screen to setup criteria checks (e.g. enable fuzzy logic), e.g. associate DB tables with IPDB and VPS links.  Refer #25.
+- [ ] Importer: update local database. e.g. add missing tables, mkae corrections, etc. Refer #41 ⭐next⭐
 - [ ] Scanner: link to 3rd party websites for missing content (previously populated in database)
-- [ ] GitHub Events: CI build.. and some more unit test.
