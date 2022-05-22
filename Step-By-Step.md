@@ -25,6 +25,9 @@
    1. Criteria (LHS panel)
       - Filter the content based on useful criteria, e.g. exclude original, update date range, manufacturer date range, etc.
       - Sort results by clicking table header
+   1. Local File Matching (LHS panel)
+      - View button: select to view the (fuzzy) matching local database entry. Requires PinballX/Y database setup to be correctly configured.
+      - Add button: currently disabled (pending feature implementation).
    2. Hardware (centre top panel)
        - Navigate to IPDB for further table info.
     3. Software (top RHS panel)
@@ -39,13 +42,13 @@
 1. For each table with matches..
    1. Scanner - tables with issues and fixes.
    1. Rebuilder - tables with merges
-1. Usage..
+2. Usage..
    1. Use the filter criteria (text search, content, and criteria) to find any specific table content you wna to review.
    1. Expand the table to inspect any issues.
    1. Right click the issues to get some nifty context features.. open file, show in explorer, copy path, etc.
    <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/results.png">
-<img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/results.png width=800/></div></a>
-
+     <img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/results.png width=800/></div></a>
+ 
 
 # Explorer Window (Scanner only)   
 1. Explorer - all tables.
@@ -59,7 +62,7 @@
       1. Open media files (uses your default applicaiton)
       1. Sort and re-order table columns
    <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/explorer.png">
-<img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/explorer.png width=1500/></div></a>
+   <img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/explorer.png width=1500/></div></a>
 
 # Statistics Window
 1. Top section - if you're super keen, you can review the breakdown of each checked criteria against every checked content type <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/statistics.png">
