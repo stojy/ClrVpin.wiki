@@ -25,6 +25,13 @@
    1. Criteria (LHS panel)
       - Filter the content based on useful criteria, e.g. exclude original, update date range, manufacturer date range, etc.
       - Sort results by clicking table header
+      - Update database entries (PinballY/PinballX only)..
+        - Individual tables..
+          - Add new tables via the '+' icon.
+          - Update existing tables via the 'refresh' icon.
+        - All tables..
+          - 'Add Missing Info' button to populate missing info, e.g. IPDB links, manufacturer year, etc.
+          - 'Overwrite All Info' button to synchronise your local database to the online sources. _Highly recommended!
    1. Local File Matching (LHS panel)
       - View button: select to view the (fuzzy) matching local database entry. Requires PinballX/Y database setup to be correctly configured.
       - Add button: currently disabled (pending feature implementation).
@@ -38,7 +45,7 @@
        - Click green button(s) to open the browser to the web site hosting the content.   
 
 
-# Results Window
+# Results Window (Scanner and Importer Only)
 1. For each table with matches..
    1. Scanner - tables with issues and fixes.
    1. Rebuilder - tables with merges
@@ -50,7 +57,7 @@
      <img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/results.png width=800/></div></a>
  
 
-# Explorer Window (Scanner only)   
+# Explorer Window (Scanner Only)   
 1. Explorer - all tables.
       1. Lists ALL of the tables referenced in your front end database.
       2. Links to the IPDB entry if either entries exist in the DB..
@@ -105,5 +112,6 @@
       1. Time taken - nope, it's not broken.. it really was that quick!!
 
 # Logs Window
-Very useful for inspecting and understanding why the file operations (keep, merge, move, or delete) were performed. <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/logs.png">
+- Very useful for inspecting and understanding why the file operations (keep, merge, move, or delete) were performed. <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/logs.png">
 <img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/logs.png width=1500/></div></a>
+- Enable "diagnostic logging" from the settings page to include additional logging (for the curious and debugging).
