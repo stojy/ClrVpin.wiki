@@ -10,5 +10,7 @@
 - [x] Importer: import VPS from the internet, fix/amend feed as required, navigate content, link to 3rd party sites, and allow user filtering
 - [x] GitHub Events: CI build.. and some more unit test.
 - [x] Importer: match against local database.. add settings screen to setup criteria checks (e.g. enable fuzzy logic), e.g. associate DB tables with IPDB and VPS links.  Refer #25.
-- [ ] Importer: update local database. e.g. add missing tables, mkae corrections, etc. Refer #41 ⭐next⭐
-- [ ] Scanner: link to 3rd party websites for missing content (previously populated in database)
+- [x] Importer: update local database. e.g. add missing tables, mkae corrections, etc.
+- [ ] Rebuilder/Importer: improve fuzzy matching algorithms to cater for more scenarios. ⭐next⭐
+- [ ] Importer: list unmatched local tables separately via their own window/UI (currently only logged).
+- [ ] Scanner: don't mark B2S as missing if they are designated as belong to PuP.
