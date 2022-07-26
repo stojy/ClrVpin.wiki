@@ -24,11 +24,23 @@ A picture is worth a thousand words.
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/logs.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/logs.png width=1200/></div></a>
 
 # Importer
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/settings.png height=150/></div></a>
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/settings.png height=350/></div></a>
+
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/results.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/results.png width=1200/></div></a>
+
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/statistics.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/statistics.png width=600/></div></a>
+
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/logs.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/logs.png width=1200/></div></a>
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/entry.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/entry.png width=400/></div></a>
+
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/results-popup.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/results-popup.png width=600/></div></a>
+
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/db-add-entry.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/db-add-entry.png width=600/></div></a>
+
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/db-update-entry.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/db-update-entry.png width=600/></div></a>
+
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/overwrite-all-info-popup.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/overwrite-all-info-popup.png width=800/></div></a>
+
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/tables-updated-popup.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/tables-updated-popup.png width=450/></div></a>
 
 # About
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/about.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/about.png width=400/></div></a>
@@ -39,4 +51,4 @@ A picture is worth a thousand words.
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/progress.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/progress.png width=700/></div></a>
 
 # Upgrade
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/new_version_available.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/new_version_available.png height=450/></div></a>
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/new_version_available.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/new_version_available.png width=500/></div></a>
