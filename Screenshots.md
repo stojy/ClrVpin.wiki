@@ -5,7 +5,7 @@
 A picture is worth a thousand words. 
 
 # Home
-<a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/home.png"><img src="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/home.png" height=400></a>
+<a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/home.png"><img src="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/home.png" height=500></a>
 
 # Settings
 <a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/settings/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/settings/settings.png height=600/></a>
