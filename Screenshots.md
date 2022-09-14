@@ -34,9 +34,11 @@ A picture is worth a thousand words.
 
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/results-popup.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/results-popup.png width=600/></div></a>
 
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/db-add-entry.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/db-add-entry.png width=600/></div></a>
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/db-add-missing-table.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/db-add-missing-table.png width=600/></div></a>
 
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/db-update-entry.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/db-update-entry.png width=600/></div></a>
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/db-update-matched-table.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/db-update-matched-table.png width=600/></div></a>
+
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/db-update-unmatched-table.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/db-update-unmatched-table.png width=600/></div></a>
 
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/overwrite-all-info-popup.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/overwrite-all-info-popup.png width=800/></div></a>
 
