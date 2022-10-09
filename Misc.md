@@ -7,8 +7,9 @@ Invoke via a batch file
 `FORFILES /M *.vpx /C "cmd /c if not exist @fname.pov echo exporting @file && vpinballx -Pov @file"`
 
 ## Trimming Wheel Images
-Install [magick](https://imagemagick.org/) and then invoke via a batch file "trim.bat"
+Install [magick](https://imagemagick.org/) and invoke via a batch file following to trim images of unnecessary white space
 
-`md trimmed`
+`if not exist trimmed mkdir trimmed`
 
-`magick *.png -trim -set filename:f %%t trimmed/%%[filename:f].png`
+`magick -verbose *.png -fuzz 5%% -trim -set filename:f %%t trimmed/%%[filename:f].png`
+
