@@ -11,8 +11,8 @@
 - [x] GitHub Events: CI build.. and some more unit test.
 - [x] Importer: match against local database.. add settings screen to setup criteria checks (e.g. enable fuzzy logic), e.g. associate DB tables with IPDB and VPS links.
 - [x] Importer: write local database. e.g. add missing tables, make corrections, etc.
-- [ ] Importer: list tables of all 3 variants.. matched, unmatched, and missing.  Include the unmatched tables, where entries only exist in the local database, but not in the online feed. ⭐in progress⭐
-- [ ] General: improve performance of UI and fuzzy matching. ⭐in progress⭐
+- [x] Importer: list tables of all 3 variants.. matched, unmatched, and missing.  Include the unmatched tables, where entries only exist in the local database, but not in the online feed. ⭐in progress⭐
+- [x] General: improve performance of UI and fuzzy matching. ⭐in progress⭐
 - [ ] Rebuilder/Importer: improve fuzzy matching algorithms to cater for more scenarios. 
 - [ ] Scanner: don't mark B2S as missing if they are designated as belonging to PuP.
 - [ ] General: consider a docked window layout instead of separate windows.
