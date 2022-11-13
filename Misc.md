@@ -1,5 +1,5 @@
 # Tidbits
-Miscellaneous tidbits of information that whilst isn't strictly ClrVpin specific, is hopefully useful anyway.
+Miscellaneous tidbits of information that whilst aren't strictly ClrVpin specific, they are hopefully useful anyway for maintaining an optimal collection.
 
 ## Creating POVs
 Invoke via a batch file
