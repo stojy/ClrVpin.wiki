@@ -13,5 +13,6 @@
 - [x] Importer: write local database. e.g. add missing tables, make corrections, etc.
 - [x] Importer: list tables of all 3 variants.. matched, unmatched, and missing.  Include the unmatched tables, where entries only exist in the local database, but not in the online feed.
 - [x] General: improve performance of UI and fuzzy matching.
-- [ ] Rebuilder/Importer: improve fuzzy matching algorithms to cater for more partial matching scenarios between local database and the VPS feed and/or newly downloaded files. ⭐in progress⭐
+- [x] Rebuilder/Importer: improve fuzzy matching algorithms to cater for more partial matching scenarios between local database and the VPS feed and/or newly downloaded files.
+- [ ] Generate a list of content files that have been updated based on file creation/update time stamps. ⭐in progress⭐
 - [ ] Scanner: don't mark B2S as missing if they are designated as belonging to PuP.
