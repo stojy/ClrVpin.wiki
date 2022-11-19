@@ -17,11 +17,11 @@ A picture is worth a thousand words.
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/explorer.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/explorer.png width=1200/></div></a>
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/logs.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/logs.png width=1200/></div></a>
 
-# Merger
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/merger/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/merger/settings.png width=600/></div></a>
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/merger/results.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/merger/results.png width=1200/></div></a>
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/merger/statistics.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/merger/statistics.png width=800/></div></a>
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/merger/logs.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/merger/logs.png width=1200/></div></a>
+# Rebuilder
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/settings.png width=600/></div></a>
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/results.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/results.png width=1200/></div></a>
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/statistics.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/statistics.png width=800/></div></a>
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/logs.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/logs.png width=1200/></div></a>
 
 # Importer
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/settings.png height=600/></div></a>

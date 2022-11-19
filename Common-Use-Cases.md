@@ -2,9 +2,9 @@
 - Run Importer with fuzzy matching enabled
 - Individual tables..
   - Add new tables via the '+' icon.  After adding a new table to the database..
-    - Use 'Feeder' to download new content (refer below)
-    - Use 'Merger' to merge new content (refer below)
-    - Use 'Cleaner' to clean the new content (refer below)
+    - Use 'Importer' to download new content (refer below)
+    - Use 'Rebuilder' to merge new content (refer below)
+    - Use 'Scanner' to clean the new content (refer below)
   - Update existing tables via the 'refresh' icon.  After updating a table name or description..
     - Use 'Scanner' to clean the existing content (refer below)
 - All tables..

@@ -34,8 +34,8 @@ Run "Scannner" with trainer wheels to confirm your collection is 'clean' (based 
 ***
 
 ###  3. Import New Content To Your Collection
-1. Run "Merger" for each content type to merge the files into your collection.
-2. Run "Cleaner" to ensure your collection remains clean.  e.g. remove duplicate files.
+1. Run "Rebuilder" for each conent type to add the files to your collection.
+2. Run "Scanner" to ensure your collection remains clean.  e.g. remove duplicate files.
 
 ***
 
