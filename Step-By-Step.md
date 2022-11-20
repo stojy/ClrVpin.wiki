@@ -9,18 +9,18 @@
 1. Back to the home page (the settings are saved automatically).
 
 # 1. Cleaner
-1. Select "Cleaner" and configure as required. It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help.
+1. Select Cleaner button and configure as required. It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help.
    <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/settings.png height=400/></div></a>
 1. 'Multiple match preference' is particularly useful to decide the preferred action when you have multiple matching files.  For example, during your first run or after a rebuild.
 1. Select 'Start'.  Depending on how many files and how fast your PC is, this typically only takes a few seconds.
 
 # 2. Merger
-1. Select "Merger" and configure as required. It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help.
+1. Select Merger button and configure as required. It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help.
    <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/merger/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/merger/settings.png height=400/></div></a>
 
 # 3. Feeder
-1. Select "Feeder" and cnfigure as required. It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help. This will make a call to a website (github) that hosts the VPS feed.
-   <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/results.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/results.png height=400/></div></a>
+1. Select Feeder button and configure as required. It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help. This will make a call to a website (github) that hosts the VPS feed.
+   <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/results.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/results.png height=400/></div></a>
 2. Results window..
    1. Criteria (LHS panel)
       - Filter the content based on useful criteria, e.g. exclude original, update date range, manufacturer date range, etc.
