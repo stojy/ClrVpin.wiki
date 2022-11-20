@@ -10,12 +10,12 @@ A picture is worth a thousand words.
 # Settings
 <a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/settings/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/settings/settings.png height=600/></a>
 
-# Scanner
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/settings.png width=400/></div></a>
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/results.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/results.png Width=1200/></div></a>
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/statistics.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/statistics.png width=600/></div></a>
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/explorer.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/explorer.png width=1200/></div></a>
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/logs.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/logs.png width=1200/></div></a>
+# Cleaner
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/settings.png width=400/></div></a>
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/results.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/results.png Width=1200/></div></a>
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/statistics.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/statistics.png width=600/></div></a>
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/explorer.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/explorer.png width=1200/></div></a>
+<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/logs.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/logs.png width=1200/></div></a>
 
 # Rebuilder
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/settings.png width=600/></div></a>
