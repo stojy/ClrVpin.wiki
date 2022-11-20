@@ -62,7 +62,7 @@
 ***
 
 # #6 - Manually Updating Database (Advanced Users)
-- _**Not recommended since this can be done automatically via the 'Importer' database features**_..
+- _**Not recommended since this can be done automatically via the Feeder database features**_..
   - Single table: add and update
   - All tables: add missing info and overwrite info
 - But, if you do manually update your database (e.g. change table/game name or description), then you can run Cleaner to resynchronise your content files to match the updated database(s).
