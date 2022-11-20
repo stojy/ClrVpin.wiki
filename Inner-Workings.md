@@ -1,4 +1,4 @@
-# Scanner
+# Cleaner
 ## Phase 1: Loading
 1. Parse the PinballX/Y DB to extract all the tables (aka games)
 
@@ -46,5 +46,5 @@
    1. For the single configured content type..
       1. For each 'hit' (matching file) AND if the fix criteria option is active AND if the ignore option is not relevant..
          1. Remove the existing file from the destination folder
-         1. Copy the new file from the source folder.  Note, no attempt to 'clean' the file is performed.. the 'scanner' needs to be run again.
-2. File backup handling is the same as scanner.
+         1. Copy the new file from the source folder.  Note, no attempt to 'clean' the file is performed.. the 'Cleaner' needs to be run again.
+2. File backup handling is the same as Cleaner.
