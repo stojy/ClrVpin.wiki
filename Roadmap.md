@@ -14,6 +14,7 @@
 - [x] Importer: list tables of all 3 variants.. matched, unmatched, and missing.  Include the unmatched tables, where entries only exist in the local database, but not in the online feed.
 - [x] General: improve performance of UI and fuzzy matching.
 - [x] Rebuilder/Importer: improve fuzzy matching algorithms to cater for more partial matching scenarios between local database and the VPS feed and/or newly downloaded files.
-- [ ] General: rebrand the existing features to better reflect their usage and remove ambiguity with the upcomign 'Explorer' feature. ⭐in progress⭐
-- [ ] Explorer: new feature to navigate the existing collection and identify updated collection content based on file creation/update timestamps. ⭐in progress⭐
+- [x] General: rebrand the existing features to better reflect their usage and remove ambiguity with the upcomign 'Explorer' feature.
+- [x] Explorer v1: new feature to navigate the existing collection and identify updated collection content based on file creation/update timestamps.
+- [ ] Explorer v2: isometric 3d visual representation of content, ignore stale content, and open file/folder functionality. 
 - [ ] Scanner: don't mark B2S as missing if they are designated as belonging to PuP.
