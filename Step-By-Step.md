@@ -8,19 +8,19 @@
    <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/settings/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/settings/settings.png height=600/></div></a>
 1. Back to the home page (the settings are saved automatically).
 
-# 1. Scanner
-1. Select "Scanner" (big green button) and configure the scanner as required.  It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help.
-   <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/settings.png height=400/></div></a>
+# 1. Cleaner
+1. Select Cleaner button and configure as required. It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help.
+   <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/settings.png height=400/></div></a>
 1. 'Multiple match preference' is particularly useful to decide the preferred action when you have multiple matching files.  For example, during your first run or after a rebuild.
 1. Select 'Start'.  Depending on how many files and how fast your PC is, this typically only takes a few seconds.
 
-# 2. Rebuilder
-1. Select "Rebuilder" and configure the rebuilder as required.  It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help.
-   <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/settings.png height=400/></div></a>
+# 2. Merger
+1. Select Merger button and configure as required. It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help.
+   <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/merger/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/merger/settings.png height=400/></div></a>
 
-# 3. Importer
-1. Select "Importer" to initiate VPS content.  This will make a call to the VPS site.
-   <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/results.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/importer/results.png height=400/></div></a>
+# 3. Feeder
+1. Select Feeder button and configure as required. It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help. This will make a call to a website (github) that hosts the VPS feed.
+   <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/results.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/results.png height=400/></div></a>
 2. Results window..
    1. Criteria (LHS panel)
       - Filter the content based on useful criteria, e.g. exclude original, update date range, manufacturer date range, etc.
@@ -45,19 +45,19 @@
        - Click green button(s) to open the browser to the web site hosting the content.   
 
 
-# Results Window (Scanner and Importer Only)
+# Results Window (Cleaner and Merger Only)
 1. For each table with matches..
-   1. Scanner - tables with issues and fixes.
+   1. Cleaner - tables with issues and fixes.
    1. Rebuilder - tables with merges
 2. Usage..
    1. Use the filter criteria (text search, content, and criteria) to find any specific table content you wna to review.
    1. Expand the table to inspect any issues.
    1. Right click the issues to get some nifty context features.. open file, show in explorer, copy path, etc.
-   <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/results.png">
-     <img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/results.png width=800/></div></a>
+   <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/results.png">
+     <img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/results.png width=800/></div></a>
  
 
-# Explorer Window (Scanner Only)   
+# Explorer Window (Cleaner Only)   
 1. Explorer - all tables.
       1. Lists ALL of the tables referenced in your front end database.
       2. Links to the IPDB entry if either entries exist in the DB..
@@ -68,12 +68,12 @@
          2. ❗ = table needs some TLC (aka fixing).
       1. Open media files (uses your default applicaiton)
       1. Sort and re-order table columns
-   <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/explorer.png">
-   <img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/explorer.png width=1500/></div></a>
+   <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/explorer.png">
+   <img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/explorer.png width=1500/></div></a>
 
 # Statistics Window
-1. Top section - if you're super keen, you can review the breakdown of each checked criteria against every checked content type <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/statistics.png">
-<img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/statistics.png width=450/></div></a>
+1. Top section - if you're super keen, you can review the breakdown of each checked criteria against every checked content type <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/statistics.png">
+<img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/statistics.png width=450/></div></a>
     1. Format: xxx/yyy [(<size>)]: <action> www (<size>), <action> zzz (<size>)
        - xxx = tables that have matching content type for the specific criteria
        - yyy = all possible tables defined in your PinballX database file.  n/a for unknown and unsupported, i.e. since there was no corresponding database table entry.
@@ -85,8 +85,8 @@
        - xxx = count of files matching the action
        - <size> = total size of the relevant files
 1. Bottom section - when you just want a quick summary of what happened.  Information is contextual.
-   1. Scanner    <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/statistics.png">
-<img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/statistics.png width=450/></div></a>
+   1. Cleaner    <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/statistics.png">
+<img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/statistics.png width=450/></div></a>
       1. Totals
          - Available Tables = total number of tables defineed in your PinballX database.
          - Possible Content = (total number of tables) X (total number of possible content types)
@@ -112,6 +112,6 @@
       1. Time taken - nope, it's not broken.. it really was that quick!!
 
 # Logs Window
-- Very useful for inspecting and understanding why the file operations (keep, merge, move, or delete) were performed. <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/logs.png">
-<img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/scanner/logs.png width=1500/></div></a>
+- Very useful for inspecting and understanding why the file operations (keep, merge, move, or delete) were performed. <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/logs.png">
+<img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/logs.png width=1500/></div></a>
 - Enable "diagnostic logging" from the settings page to include additional logging (for the curious and debugging).

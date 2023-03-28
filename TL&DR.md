@@ -1,6 +1,6 @@
 ###  1. Clean Your Collection
 Run "Scannner" with trainer wheels to confirm your collection is 'clean' (based on user preferences).
-1. Run "Scanner" _without_ trainer wheels to clean the colleciton.
+1. Run Cleaner _without_ trainer wheels to clean the colleciton.
 1. Optionally navigate through your collection to open content and/or view them in explorer
 
 ***
@@ -8,7 +8,7 @@ Run "Scannner" with trainer wheels to confirm your collection is 'clean' (based 
 ###  2. Download New Content
 #### A. Update/Fix Local Database (PinballY/X frontend) With Online Information
   1. Select 'fuzzy matching' to check online content against your local content (PinballX/Y database format only)
-  1. Run scanner _before _making any changes to ensure your content files are correctly synchronised with your database(s).
+  1. Run Cleaner _before _making any changes to ensure your content files are correctly synchronised with your database(s).
   1. Individual table..
      - Add Missing Table - select green add icon ('+' symbol) to add a new table entry
      - Update Matched Table - select blue update icon ('swirl' symbol) to update a matched table entry
@@ -24,7 +24,7 @@ Run "Scannner" with trainer wheels to confirm your collection is 'clean' (based 
   1. All tables.. 
      - Select 'Add Missing Info' to add any missing information
      - Select 'Overwrite All Info' to replace any old/incorrect information
-  1. Re-run scanner _after_ making any changes to ensure your content files are one again correctly synchronised with your database(s).
+  1. Re-run Cleaner _after_ making any changes to ensure your content files are one again correctly synchronised with your database(s).
 
 #### B. Check For Updated Content (tables, wheels, etc)
   1. Use filters (on the left hand side) to show missing and/or updated content.
