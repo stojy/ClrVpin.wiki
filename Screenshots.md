@@ -8,7 +8,7 @@ A picture is worth a thousand words.
 <a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/home.png"><img src="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/home.png" height=500></a>
 
 # Settings
-<a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/settings/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/settings/settings.png height=600/></a>
+<a href="screenshots/settings/settings.png"><img src=screenshots/settings/settings.png height=600/></a>
 
 # Cleaner
 <div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/settings.png width=400/></div></a>
