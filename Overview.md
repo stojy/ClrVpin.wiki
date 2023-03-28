@@ -1,7 +1,7 @@
-[Why, What, How](https://github.com/stojy/ClrVpin/wiki/Why,-What,-How)
+[Why, What, How](Why,-What,-How)
 
-[ClrMamePro](https://github.com/stojy/ClrVpin/wiki/ClrMamePro)
+[ClrMamePro](ClrMamePro)
 
-[Setup](https://github.com/stojy/ClrVpin/wiki/Setup)
+[Setup](Setup)
 
-[Screenshots](https://github.com/stojy/ClrVpin/wiki/Screenshots)
+[Screenshots](Screenshots)

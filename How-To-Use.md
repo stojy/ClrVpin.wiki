@@ -1,5 +1,5 @@
-[TL&DR](https://github.com/stojy/ClrVpin/wiki/TL&DR)
+[TL&DR](TL&DR)
 
-[Common Use Cases](https://github.com/stojy/ClrVpin/wiki/common-use-cases)
+[Common Use Cases](common-use-cases)
 
-[Step By Step](https://github.com/stojy/ClrVpin/wiki/step-by-step)
+[Step By Step](step-by-step)

@@ -52,7 +52,7 @@
     - 2nd pass: trainer wheels OFF to do the actual merge. 
 - Step 2: review remaining 'tables' files that weren't merged..
   - Unwanted tables: delete the files manually
-  - Unmatched tables: rename the files manually to match the table description.  Ideally, these should be few as the 'fuzzy matching' logic will take care of the common mismatch scenarios (refer [here](https://github.com/stojy/ClrVpin/wiki/Fuzzy-Logic))
+  - Unmatched tables: rename the files manually to match the table description.  Ideally, these should be few as the 'fuzzy matching' logic will take care of the common mismatch scenarios (refer [here](Fuzzy-Logic))
   - New tables: manually run the usual workflow for importing new table files..
     - Not essential, but recommended to rename the file in the 'standard' format: "\<table\> (\<manufacturer\> \<year\>).vpx"
     - Move the files manually into the 'table' installation folder.
