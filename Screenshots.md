@@ -30,7 +30,6 @@ A picture is worth a thousand words.
 <div><a href="screenshots/cleaner/settings.png"><img src=screenshots/cleaner/settings.png width=400/></div></a>
 <div><a href="screenshots/cleaner/results.png"><img src=screenshots/cleaner/results.png Width=1200/></div></a>
 <div><a href="screenshots/cleaner/statistics.png"><img src=screenshots/cleaner/statistics.png width=600/></div></a>
-<div><a href="screenshots/cleaner/explorer.png"><img src=screenshots/cleaner/explorer.png width=1200/></div></a>
 <div><a href="screenshots/cleaner/logs.png"><img src=screenshots/cleaner/logs.png width=1200/></div></a>
 
 # Settings
