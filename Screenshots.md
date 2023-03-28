@@ -5,54 +5,44 @@
 A picture is worth a thousand words. 
 
 # Home
-<a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/home.png"><img src="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/home.png" height=500></a>
+<a href="screenshots/home.png"><img src="screenshots/home.png" height=500></a>
+
+# Feeder
+<div><a href="screenshots/feeder/settings.png"><img src=screenshots/feeder/settings.png height=600/></div></a>
+<div><a href="screenshots/feeder/results.png"><img src=screenshots/feeder/results.png width=1500/></div></a>
+<div><a href="screenshots/feeder/image-popup.png"><img src=screenshots/feeder/image-popup.png width=1200/></div></a>
+<div><a href="screenshots/feeder/statistics.png"><img src=screenshots/feeder/statistics.png width=600/></div></a>
+<div><a href="screenshots/feeder/logs.png"><img src=screenshots/feeder/logs.png width=1200/></div></a>
+<div><a href="screenshots/feeder/results-popup.png"><img src=screenshots/feeder/results-popup.png width=600/></div></a>
+<div><a href="screenshots/feeder/db-add-missing-table.png"><img src=screenshots/feeder/db-add-missing-table.png width=600/></div></a>
+<div><a href="screenshots/feeder/db-update-matched-table.png"><img src=screenshots/feeder/db-update-matched-table.png width=600/></div></a>
+<div><a href="screenshots/feeder/db-update-unmatched-table.png"><img src=screenshots/feeder/db-update-unmatched-table.png width=600/></div></a>
+<div><a href="screenshots/feeder/overwrite-all-info-popup.png"><img src=screenshots/feeder/overwrite-all-info-popup.png width=800/></div></a>
+<div><a href="screenshots/feeder/tables-updated-popup.png"><img src=screenshots/feeder/tables-updated-popup.png width=450/></div></a>
+
+# Merger
+<div><a href="screenshots/merger/settings.png"><img src=screenshots/merger/settings.png width=600/></div></a>
+<div><a href="screenshots/merger/results.png"><img src=screenshots/merger/results.png width=1200/></div></a>
+<div><a href="screenshots/merger/statistics.png"><img src=screenshots/merger/statistics.png width=800/></div></a>
+<div><a href="screenshots/merger/logs.png"><img src=screenshots/merger/logs.png width=1200/></div></a>
+
+# Cleaner
+<div><a href="screenshots/cleaner/settings.png"><img src=screenshots/cleaner/settings.png width=400/></div></a>
+<div><a href="screenshots/cleaner/results.png"><img src=screenshots/cleaner/results.png Width=1200/></div></a>
+<div><a href="screenshots/cleaner/statistics.png"><img src=screenshots/cleaner/statistics.png width=600/></div></a>
+<div><a href="screenshots/cleaner/explorer.png"><img src=screenshots/cleaner/explorer.png width=1200/></div></a>
+<div><a href="screenshots/cleaner/logs.png"><img src=screenshots/cleaner/logs.png width=1200/></div></a>
 
 # Settings
 <a href="screenshots/settings/settings.png"><img src=screenshots/settings/settings.png height=600/></a>
 
-# Cleaner
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/settings.png width=400/></div></a>
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/results.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/results.png Width=1200/></div></a>
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/statistics.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/statistics.png width=600/></div></a>
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/explorer.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/explorer.png width=1200/></div></a>
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/logs.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/cleaner/logs.png width=1200/></div></a>
-
-# Rebuilder
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/settings.png width=600/></div></a>
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/results.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/results.png width=1200/></div></a>
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/statistics.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/statistics.png width=800/></div></a>
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/logs.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/rebuilder/logs.png width=1200/></div></a>
-
-# Feeder
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/settings.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/settings.png height=600/></div></a>
-
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/results.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/results.png width=1500/></div></a>
-
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/image-popup.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/image-popup.png width=1200/></div></a>
-
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/statistics.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/statistics.png width=600/></div></a>
-
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/logs.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/logs.png width=1200/></div></a>
-
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/results-popup.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/results-popup.png width=600/></div></a>
-
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/db-add-missing-table.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/db-add-missing-table.png width=600/></div></a>
-
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/db-update-matched-table.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/db-update-matched-table.png width=600/></div></a>
-
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/db-update-unmatched-table.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/db-update-unmatched-table.png width=600/></div></a>
-
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/overwrite-all-info-popup.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/overwrite-all-info-popup.png width=800/></div></a>
-
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/tables-updated-popup.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/feeder/tables-updated-popup.png width=450/></div></a>
-
 # About
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/about.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/about.png width=400/></div></a>
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/donate.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/donate.png height=400/></div></a>
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/thanks.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/about/thanks.png height=400/></div></a>
+<div><a href="screenshots/about/about.png"><img src=screenshots/about/about.png width=400/></div></a>
+<div><a href="screenshots/about/donate.png"><img src=screenshots/about/donate.png height=400/></div></a>
+<div><a href="screenshots/about/thanks.png"><img src=screenshots/about/thanks.png height=400/></div></a>
 
 # Progress
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/progress.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/progress.png width=700/></div></a>
+<div><a href="screenshots/progress.png"><img src=screenshots/progress.png width=700/></div></a>
 
 # Upgrade
-<div><a href="https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/new_version_available.png"><img src=https://github.com/stojy/ClrVpin/raw/master/docs/screenshots/new_version_available.png width=500/></div></a>
+<div><a href="screenshots/new_version_available.png"><img src=screenshots/new_version_available.png width=500/></div></a>
