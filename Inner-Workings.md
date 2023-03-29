@@ -15,8 +15,7 @@
             - Fuzzy: refer [Fuzzy Logic](Fuzzy-Logic)
          1. Mark file as 'unknown' if none of the above criteia match.
    1. For files that don't match any configured extension..
-      1. Mark file as 'unsupported' IF the check criteria is enabled.
-            
+      1. Mark file as 'unsupported' IF the check criteria is enabled.           
 
 ## Phase 3: Fixing
 1. For each table (from the DB)..
@@ -30,6 +29,8 @@
       2. Delete unknown and unsupported files: i.e. anything that wasn't designatd as a table 'hit'
 2. ALL renamed and deleted files are first copied to the backup folder and indexed against the current date/time.
 3. If the backup folder is empty (e.g. no fixed files), then delete the backup folder (and any sub-folders)
+
+<br/>
 
 # Merger
 ## Phase 1: Loading
@@ -45,6 +46,6 @@
 1. For each table (from the DB)..
    1. For the single configured content type..
       1. For each 'hit' (matching file) AND if the fix criteria option is active AND if the ignore option is not relevant..
-         1. Remove the existing file from the destination folder
-         1. Copy the new file from the source folder.  Note, no attempt to 'clean' the file is performed.. the 'Cleaner' needs to be run again.
+         - Remove the existing file from the destination folder
+         - Copy the new file from the source folder.  Note, no attempt to 'clean' the file is performed.. the 'Cleaner' needs to be run again.
 2. File backup handling is the same as Cleaner.
