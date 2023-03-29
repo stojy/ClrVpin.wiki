@@ -8,15 +8,21 @@
    <div><a href="screenshots/settings/settings.png"><img src=screenshots/settings/settings.png height=600/></div></a>
 1. Back to the home page (the settings are saved automatically).
 
+<br/>
+
 # 1. Cleaner
 1. Select Cleaner button and configure as required. It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help.
    <div><a href="screenshots/cleaner/settings.png"><img src=screenshots/cleaner/settings.png height=400/></div></a>
 1. 'Multiple match preference' is particularly useful to decide the preferred action when you have multiple matching files.  For example, during your first run or after a rebuild.
 1. Select 'Start'.  Depending on how many files and how fast your PC is, this typically only takes a few seconds.
 
+<br/>
+
 # 2. Merger
 1. Select Merger button and configure as required. It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help.
    <div><a href="screenshots/merger/settings.png"><img src=screenshots/merger/settings.png height=400/></div></a>
+
+<br/>
 
 # 3. Feeder
 1. Select Feeder button and configure as required. It should be self evident, but if in doubt hover the mouse over the checkboxes to get some help. This will make a call to a website (github) that hosts the VPS feed.
@@ -44,21 +50,10 @@
        - Check for desired author, version, last update time, etc
        - Click green button(s) to open the browser to the web site hosting the content.   
 
+<br/>
 
-# Results Window (Cleaner and Merger Only)
-1. For each table with matches..
-   1. Cleaner - tables with issues and fixes.
-   1. Merger - tables with merges
-2. Usage..
-   1. Use the filter criteria (text search, content, and criteria) to find any specific table content you wna to review.
-   1. Expand the table to inspect any issues.
-   1. Right click the issues to get some nifty context features.. open file, show in explorer, copy path, etc.
-   <div><a href="screenshots/cleaner/results.png">
-     <img src=screenshots/cleaner/results.png width=800/></div></a>
- 
-
-# Explorer Window (Cleaner Only)   
-1. Explorer - all tables.
+# Explorer
+1. Inspect details of your collection.
       1. Lists ALL of the tables referenced in your front end database.
       2. Links to the IPDB entry if either entries exist in the DB..
          1. IpdbId - used by [PinballY](https://github.com/mjrgh/PinballY)
@@ -66,10 +61,34 @@
       1. Tables that are identified..
          1. ✔️ = table is completely clean (valid).
          2. ❗ = table needs some TLC (aka fixing).
-      1. Open media files (uses your default applicaiton)
+      1. Open media files (uses your default application)
       1. Sort and re-order table columns
-   <div><a href="screenshots/cleaner/explorer.png">
-   <img src=screenshots/cleaner/explorer.png width=1500/></div></a>
+   <div><a href="screenshots/explorer/results.png">
+   <img src=screenshots/explorer/results.png width=1500/></div></a>
+
+<br/>
+
+# Merger Results
+1. For each table with matches.. shows files.
+2. Usage..
+   1. Use the filter criteria (text search, content, and criteria) to find any specific table content you wna to review.
+   1. Expand the table to inspect any issues.
+   1. Right click the issues to get some nifty context features.. open file, show in explorer, copy path, etc.
+   <div><a href="screenshots/merger/results.png">
+     <img src=screenshots/merger/results.png width=800/></div></a>
+
+<br/>
+
+# Cleaner Results
+1. For each table with matches.. shows issues and fixes.
+2. Usage..
+   1. Use the filter criteria (text search, content, and criteria) to find any specific table content you wna to review.
+   1. Expand the table to inspect any issues.
+   1. Right click the issues to get some nifty context features.. open file, show in explorer, copy path, etc.
+   <div><a href="screenshots/cleaner/results.png">
+     <img src=screenshots/cleaner/results.png width=800/></div></a>
+ 
+<br/>
 
 # Statistics Window
 1. Top section - if you're super keen, you can review the breakdown of each checked criteria against every checked content type <div><a href="screenshots/cleaner/statistics.png">
@@ -110,6 +129,8 @@
          - Merged  = files that were merged, i.e. matched AND did not fall foul of the ignore criteria
          - Ignored = files that were NOT merged, i.e. didn't match OR matched but fell foul of the ignore criteria
       1. Time taken - nope, it's not broken.. it really was that quick!!
+
+<br/>
 
 # Logs Window
 - Very useful for inspecting and understanding why the file operations (keep, merge, move, or delete) were performed. <div><a href="screenshots/cleaner/logs.png">
