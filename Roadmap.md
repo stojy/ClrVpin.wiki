@@ -1,20 +1,21 @@
 # Milestones
-- [x] Scanner: Frontend media; table video, backglass video, table audio, launch audio, and wheels
+- [x] Cleaner: Frontend media; table video, backglass video, table audio, launch audio, and wheels
 - [x] Installer: msi double click installer
 - [x] Wiki: provide some useful info
-- [x] Rebuilder: import new files from another folder
-- [x] Scanner: VP Content; table, backglass, POV, VBS, etc.
-- [x] Scanner: additional content types; flyers, instruction cards, etc
-- [x] Scanner: multiple file match criteria; name (existing), most recent, and largest size
-- [x] Scanner/Rebuilder: implement useful fuzzy logic matching features; scoring, keyword substitution, etc.
-- [x] Importer: import VPS from the internet, fix/amend feed as required, navigate content, link to 3rd party sites, and allow user filtering
+- [x] Merger: import new files from another folder
+- [x] Cleaner: VP Content; table, backglass, POV, VBS, etc.
+- [x] Cleaner: additional content types; flyers, instruction cards, etc
+- [x] Cleaner: multiple file match criteria; name (existing), most recent, and largest size
+- [x] Cleaner/Merger: implement useful fuzzy logic matching features; scoring, keyword substitution, etc.
+- [x] Feeder: import VPS from the internet, fix/amend feed as required, navigate content, link to 3rd party sites, and allow user filtering
 - [x] GitHub Events: CI build.. and some more unit test.
-- [x] Importer: match against local database.. add settings screen to setup criteria checks (e.g. enable fuzzy logic), e.g. associate DB tables with IPDB and VPS links.
-- [x] Importer: write local database. e.g. add missing tables, make corrections, etc.
-- [x] Importer: list tables of all 3 variants.. matched, unmatched, and missing.  Include the unmatched tables, where entries only exist in the local database, but not in the online feed.
+- [x] Feeder: match against local database.. add settings screen to setup criteria checks (e.g. enable fuzzy logic), e.g. associate DB tables with VPDB and VPS links.
+- [x] Feeder: write local database. e.g. add missing tables, make corrections, etc.
+- [x] Feeder: list tables of all 3 variants.. matched, unmatched, and missing.  Include the unmatched tables, where entries only exist in the local database, but not in the online feed.
 - [x] General: improve performance of UI and fuzzy matching.
-- [x] Rebuilder/Importer: improve fuzzy matching algorithms to cater for more partial matching scenarios between local database and the VPS feed and/or newly downloaded files.
-- [x] General: rebrand the existing features to better reflect their usage and remove ambiguity with the upcomign 'Explorer' feature.
+- [x] Merger/Feeder: improve fuzzy matching algorithms to cater for more partial matching scenarios between local database and the VPS feed and/or newly downloaded files.
+- [x] General: re-brand the existing features to better reflect their usage and remove ambiguity with the upcoming 'Explorer' feature.
 - [x] Explorer stage 1: new feature to navigate the existing collection and identify updated collection content based on file creation/update timestamps.
+- [x] Settings: simplify the setup/installation by detecting existing VPX/PBY/PBX installs and their paths.
 - [ ] Explorer stage 2: isometric 3d visual representation of content, ignore stale content, and open file/folder functionality. 
-- [ ] Scanner: don't mark B2S as missing if they are designated as belonging to PuP.
+- [ ] Cleaner: don't mark B2S as missing if they are designated as belonging to PuP.

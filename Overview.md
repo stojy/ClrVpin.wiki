@@ -1,6 +1,6 @@
 [Why, What, How](Why,-What,-How)
 
-[ClrMamePro](ClrMamePro)
+[ClrMamePro](ClrMamePro-comparison)
 
 [Setup](Setup)
 
