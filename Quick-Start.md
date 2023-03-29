@@ -46,7 +46,7 @@ ClrVpin supports lots of different workflows.  Below are the most popular workfl
 
 <br/>
 
-#  #5 Explorer: explore your collection
+#  #5 Explorer: inspect your collection
 1. Run Explorer to navigate your existing collection.
 2. Filter displayed tables via the filtering options on the left hand side.
 3. Open content type via the buttons on the right hand side.

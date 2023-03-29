@@ -31,13 +31,13 @@
 2. ALL renamed and deleted files are first copied to the backup folder and indexed against the current date/time.
 3. If the backup folder is empty (e.g. no fixed files), then delete the backup folder (and any sub-folders)
 
-# Rebuilder
+# Merger
 ## Phase 1: Loading
-1. Same as Scanner
+1. Same as Cleaner
 
 ## Phase 2: Checking
-1. Effectively the same as Scanner, except..
-   - the source folder is the folder specified in the rebuilder setup, i.e. NOT the folder corresponding to the configured content type.
+1. Effectively the same as Cleaner, except..
+   - the source folder is the folder specified in the merger setup, i.e. NOT the folder corresponding to the configured content type.
    - Content types is limited to one.
    - Match criteria types is reduced, e.g. "unknown files" is n/a.
 

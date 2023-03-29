@@ -48,7 +48,7 @@
 # Results Window (Cleaner and Merger Only)
 1. For each table with matches..
    1. Cleaner - tables with issues and fixes.
-   1. Rebuilder - tables with merges
+   1. Merger - tables with merges
 2. Usage..
    1. Use the filter criteria (text search, content, and criteria) to find any specific table content you wna to review.
    1. Expand the table to inspect any issues.
@@ -78,10 +78,10 @@
        - xxx = tables that have matching content type for the specific criteria
        - yyy = all possible tables defined in your PinballX database file.  n/a for unknown and unsupported, i.e. since there was no corresponding database table entry.
        - <action> = either..
-         - ignored = files that were ignored, e.g. for rebuilder didn't satisfy the 'ignore criteria' 
+         - ignored = files that were ignored, e.g. for merger didn't satisfy the 'ignore criteria' 
          - renamed = files that were incorrectly named and have been renamed
          - removed = files that were not required and have been removed
-         - merged  = files that were added (rebuilder only)
+         - merged  = files that were added (merger only)
        - xxx = count of files matching the action
        - <size> = total size of the relevant files
 1. Bottom section - when you just want a quick summary of what happened.  Information is contextual.
@@ -100,8 +100,8 @@
          2. removed - files that were not required and have been removed (moved to the backup folder)
          3. renamable and removed - files that would of been fixed if the relevant 'Fix' criteria option(s) were selected.
       1. Time taken - nope, it's not broken.. it really was that quick!!
-   1. Rebuilder <div><a href="screenshots/rebuilder/statistics.png">
-<img src=screenshots/rebuilder/statistics.png width=450/></div></a>
+   1. Merger <div><a href="screenshots/merger/statistics.png">
+<img src=screenshots/merger/statistics.png width=450/></div></a>
       1. Source Files - files from the source folder
          - Total                 = files that were reviewed for merging
          - Matched               = files that matched the criteria
