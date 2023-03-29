@@ -1,4 +1,4 @@
-[TL&DR](TL&DR)
+[Quick Start](Quick-Start)
 
 [Common Use Cases](common-use-cases)
 

@@ -4,7 +4,7 @@
   * [Setup](Setup)
   * [Screenshots](Screenshots)
 * [How To Use](How-To-Use)
-  * [TL&DR](TL&DR)
+  * [Quick Start](Quick-Start)
   * [Common Use Cases](Common-Use-Cases)
   * [Step By Step](step-by-step)
 * [Inner Workings](Inner-Workings)
