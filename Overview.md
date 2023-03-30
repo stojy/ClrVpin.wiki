@@ -2,6 +2,4 @@
 
 [ClrMamePro Comparison](ClrMamePro-comparison)
 
-[Setup](Setup)
-
 [Screenshots](Screenshots)
