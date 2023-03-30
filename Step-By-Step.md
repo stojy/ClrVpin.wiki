@@ -38,6 +38,13 @@
         - All tables..
           - 'Add Missing Info' button to populate missing info, e.g. IPDB links, manufacturer year, etc.
           - 'Overwrite All Info' button to synchronise your local database to the online sources. _Highly recommended!
+          - Note: under normal circumstances the following is NOT required
+          as the fuzzy matching logic will automatically link your local table with the online source, but under rare circumstances (e.g. table name is too short to correctly match)
+          then this may not be possible and the following fields can be updated (via the update screen) to ensure a successful match to the online source.._
+            - _Name_
+            - _Manufacturer_
+            - _Year_
+
    1. Local File Matching (LHS panel)
       - View button: select to view the (fuzzy) matching local database entry. Requires PinballX/Y database setup to be correctly configured.
       - Add button: currently disabled (pending feature implementation).

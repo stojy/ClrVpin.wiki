@@ -1,4 +1,4 @@
-ClrVpin supports lots of different workflows.  Below are the most popular workflows with a brief explanation.
+ClrVpin supports lots of different workflows.  Below are the most popular workflows with a brief explanation how to use them.
 
 <br/><a href="screenshots/home.png"><img src="screenshots/home.png" height=300></a>
 
@@ -18,25 +18,18 @@ ClrVpin supports lots of different workflows.  Below are the most popular workfl
 <br/>
 
 #  #3 Feeder: download new content
-## #3.1 Update your local PinballY/X database
+## #3.1 Update the info in your local PinballY/X database
   1. Run Cleaner _before _making any changes to ensure your content files are correctly synchronized with your database(s).
   1. Select 'fuzzy matching' to check online content against your local content (PinballX/Y database format only)
      <br/><a href="screenshots/feeder/settings.png"><img src="screenshots/feeder/settings.png" height=250></a>
-  1. Individual table..
-     - Add Missing Table - select green add icon ('+' symbol) to add a new table entry
-     - Update Matched Table - select blue update icon ('swirl' symbol) to update a matched table entry
-     - Update Unmatched Table - select green update icon ('swirl' symbol) to update an unmatched table entry.
-     
-       _Under normal circumstances this is NOT required
-       as the fuzzy matching logic will automatically link your local table with the online source, but under rare circumstances (e.g. table name is too short)
-       then this may not be possible and the following fields can be updated to ensure a successful match to the online source.._
-       - _Name_
-       - _Manufacturer_
-       - _Year_
-
-  1. All tables.. 
-     - Select 'Add Missing Info' to add any missing information
-     - Select 'Overwrite All Info' to replace any old/incorrect information
+  1. Update/add missing info
+     - Individual table..
+        - Add Missing Table - select green add icon ('+' symbol) to add a new table entry
+        - Update Matched Table - select blue update icon ('swirl' symbol) to update a matched table entry
+        - Update Unmatched Table - select green update icon ('swirl' symbol) to update an unmatched table entry.
+      - All tables.. 
+        - Select 'Add Missing Info' to add any missing information
+        - Select 'Overwrite All Info' to replace any old/incorrect information
 
       <br/><a href="screenshots/feeder/update-info.png"><img src="screenshots/feeder/update-info.png" height=70></a>
   1. Re-run Cleaner _after_ making any changes to ensure your content files are one again correctly synchronized with your database(s).
