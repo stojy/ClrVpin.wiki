@@ -1,6 +1,6 @@
-Welcome to the ClrVpin wiki!
+Welcome to the ClrVpin wiki.
 
-Use the navigation rail to the right to view the documentation.
+Use the navigation rail on the right hand side to view the documentation.
 
 <br/>
 

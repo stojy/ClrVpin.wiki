@@ -1,9 +1,9 @@
-# What
+# What Is It?
 Fuzzy logic is an approach where files are matched against the database entries based on "degrees of truth" rather than the typical binary "true or false".
 
 <br/>
 
-# Why
+# Why Do We Need It?
 Unlike the [Mame](https://www.mamedev.org/) world where ROM (and to a lesser extent other resources such as flyers) files are named consistently and uniquely identified via CRC/hash, the Virtual Pinball world is a lot more "fluid".
 
 Virtual pinball files are rarely named in a consistent manner.  To a large extent, this reflects the artistic nature of the Virtual Pinballs with authors expressing their personal preferences when creating, updating, and modding their content.
@@ -20,7 +20,7 @@ Manually matching up newly downloaded content to your existing content then beco
 
 <br/>
 
-# How
+# How Does It Work?
 This is a rapidly changing/improving area, so ultimately the code is the source of truth here.
 
 But in brief, there are various techniques/approaches employed to match files against database entries based on "degrees of truth" via..

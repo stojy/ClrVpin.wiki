@@ -1,5 +1,5 @@
-[Quick Start](Quick-Start)
+[Quick Start Guide](Quick-Start)
+
+[Step By Step Guide](step-by-step)
 
 [Common Use Cases](common-use-cases)
-
-[Step By Step](step-by-step)
