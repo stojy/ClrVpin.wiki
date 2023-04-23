@@ -17,5 +17,6 @@
 - [x] General: re-brand the existing features to better reflect their usage and remove ambiguity with the upcoming 'Explorer' feature.
 - [x] Explorer stage 1: new feature to navigate the existing collection and identify updated collection content based on file creation/update timestamps.
 - [x] Settings: simplify the setup/installation by detecting existing VPX/PBY/PBX installs and their paths.
+- [ ] Cleaner: extract ROM names from the table script. ⭐in progress⭐
 - [ ] Cleaner: don't mark B2S as missing if they are designated as belonging to PuP. ⭐in progress⭐
 - [ ] Explorer stage 2: isometric 3d visual representation of content, ignore stale content, and open file/folder functionality.
