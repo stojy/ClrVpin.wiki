@@ -14,9 +14,9 @@
 - [x] Feeder: list tables of all 3 variants.. matched, unmatched, and missing.  Include the unmatched tables, where entries only exist in the local database, but not in the online feed.
 - [x] General: improve performance of UI and fuzzy matching.
 - [x] Merger/Feeder: improve fuzzy matching algorithms to cater for more partial matching scenarios between local database and the VPS feed and/or newly downloaded files.
-- [x] General: re-brand the existing features to better reflect their usage and remove ambiguity with the upcoming 'Explorer' feature.
-- [x] Explorer stage 1: new feature to navigate the existing collection and identify updated collection content based on file creation/update timestamps.
-- [x] Settings: simplify the setup/installation by detecting existing VPX/PBY/PBX installs and their paths.
-- [ ] Cleaner: extract ROM names from the table script. ⭐in progress⭐
+- [x] General: re-brand the existing features to better reflect their usage and remove ambiguity with the upcoming 'Explorer' feature. v7.0.0.
+- [x] Explorer stage 1: new feature to navigate the existing collection and identify updated collection content based on file creation/update timestamps. v7.0.0.
+- [x] Settings: simplify the setup/installation by detecting existing VPX/PBY/PBX installs and their paths. v7.0.0.
+- [x] Cleaner: extract ROM names from the table script.  v7.1.0.
 - [ ] Cleaner: don't mark B2S as missing if they are designated as belonging to PuP. ⭐in progress⭐
 - [ ] Explorer stage 2: isometric 3d visual representation of content, ignore stale content, and open file/folder functionality.
