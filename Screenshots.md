@@ -45,6 +45,7 @@ Various screenshots demonstrating the majority of ClrVpin's functionality.
 # Explorer
 <div><a href="screenshots/explorer/results.png"><img src=screenshots/explorer/results.png Width=1200/></div></a>
 <div><a href="screenshots/explorer/results-popup.png"><img src=screenshots/explorer/results-popup.png Width=400/></div></a>
+<div><a href="screenshots/explorer/update-rom-names.png"><img src=screenshots/explorer/update-rom-names.png Width=400/></div></a>
 <div><a href="screenshots/explorer/db-update-table.png"><img src=screenshots/explorer/db-update-table.png Width=500/></div></a>
 <div><a href="screenshots/explorer/statistics.png"><img src=screenshots/explorer/statistics.png width=600/></div></a>
 <div><a href="screenshots/explorer/logs.png"><img src=screenshots/explorer/logs.png width=1200/></div></a>
