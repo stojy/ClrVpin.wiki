@@ -7,7 +7,7 @@
   * [Quick Start Guide](Quick-Start)
   * [Step By Step Guide](step-by-step)
   * [Common Use Cases](Common-Use-Cases)
-  * [Modes: GUI and CLI](Modes-Gui-Cli.md)
+  * [Modes: GUI and CLI](Modes-Gui-Cli)
 * [Inner Workings](Inner-Workings)
   * [Fuzzy Logic](Fuzzy-Logic)
 * [Roadmap](Roadmap)

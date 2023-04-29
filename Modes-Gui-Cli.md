@@ -7,7 +7,7 @@ ClrVpin can operate in the following modes.
   - Explorer
   - Settings
   - etc
-- Refer [screenshots](Screenshots.md).
+- Refer [screenshots](Screenshots).
 
 # Command Line Interface (CLI)
 - Command line (aka console) mode of operation initiated by providing any command line argument when running ClrVpin.exe.
