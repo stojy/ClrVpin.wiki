@@ -29,6 +29,8 @@ Various screenshots demonstrating the majority of ClrVpin's functionality.
 # Merger
 <div><a href="screenshots/merger/settings.png"><img src=screenshots/merger/settings.png width=500/></div></a>
 <div><a href="screenshots/merger/results.png"><img src=screenshots/merger/results.png width=1200/></div></a>
+<div><a href="screenshots/merger/results-popup-complete.png"><img src=screenshots/merger/results-popup-complete.png width=300/></div></a>
+<div><a href="screenshots/merger/results-popup-incomplete.png"><img src=screenshots/merger/results-popup-incomplete.png width=300/></div></a>
 <div><a href="screenshots/merger/statistics.png"><img src=screenshots/merger/statistics.png width=600/></div></a>
 <div><a href="screenshots/merger/logs.png"><img src=screenshots/merger/logs.png width=1200/></div></a>
 
